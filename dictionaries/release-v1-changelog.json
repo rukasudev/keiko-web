@@ -1,0 +1,1883 @@
+{
+  "categories": [
+    {
+      "id": "new_features",
+      "en": "New features",
+      "pt": "Funcionalidades novas"
+    },
+    {
+      "id": "improvements",
+      "en": "Improvements",
+      "pt": "Melhorias"
+    },
+    {
+      "id": "bug_fixes",
+      "en": "Bug fixes",
+      "pt": "Correções"
+    },
+    {
+      "id": "security",
+      "en": "Security",
+      "pt": "Segurança"
+    },
+    {
+      "id": "reliability",
+      "en": "Performance and reliability",
+      "pt": "Desempenho e confiabilidade"
+    },
+    {
+      "id": "logs_metrics",
+      "en": "Logs and metrics",
+      "pt": "Logs e métricas"
+    },
+    {
+      "id": "data",
+      "en": "Data and migrations",
+      "pt": "Dados e migrações"
+    },
+    {
+      "id": "developer",
+      "en": "Developer experience",
+      "pt": "Para quem desenvolve"
+    }
+  ],
+  "entries": [
+    {
+      "pr": 39,
+      "category": "new_features",
+      "en": "You can preview the welcome, the stream notice and the birthday celebration before anyone else sees them.",
+      "pt": "Você vê as boas-vindas, o aviso de live e a comemoração de aniversário antes de todo mundo.",
+      "evidence": "a welcome message, a live announcement and a birthday celebration can be previewed before anyone sees them"
+    },
+    {
+      "pr": 54,
+      "category": "new_features",
+      "en": "Each server has its own language, time zone and prefix, on the Server Settings screen in /setup.",
+      "pt": "Cada servidor tem o próprio idioma, fuso horário e prefixo, na tela de Configurações do Servidor do /configurar.",
+      "evidence": "Each server now keeps its own language, time zone and prefix"
+    },
+    {
+      "pr": 54,
+      "category": "new_features",
+      "en": "Ping also answers on your server's prefix, so you can test a new prefix right away.",
+      "pt": "O ping também responde no prefixo do servidor, para você testar um prefixo novo na hora.",
+      "evidence": "ke!ping answers on the server's prefix with the same latency as /ping"
+    },
+    {
+      "pr": 54,
+      "category": "new_features",
+      "en": "Each feature's panel has a Statistics button showing how it did over the last few days.",
+      "pt": "O painel de cada funcionalidade ganhou um botão Estatísticas, que mostra como ela foi nos últimos dias.",
+      "evidence": "every manager panel has a Statistics button with the last days of that feature"
+    },
+    {
+      "pr": 67,
+      "category": "new_features",
+      "en": "In stream notices and Birthday Reminders, you choose who I ping: nobody, @everyone, @here or some roles.",
+      "pt": "Nos avisos de live e nos Lembretes de Aniversário, você escolhe quem eu marco: ninguém, @everyone, @here ou alguns cargos.",
+      "evidence": "nobody, @everyone, @here or some roles"
+    },
+    {
+      "pr": 69,
+      "category": "new_features",
+      "en": "When someone mentions me, I react with a dog emoji and, now and then, answer with a WOOF.",
+      "pt": "Quando alguém me menciona, eu reajo com um emoji de cachorro e, de vez em quando, respondo com um WOOF.",
+      "evidence": "a message that mentions Keiko or his role gets a"
+    },
+    {
+      "pr": 69,
+      "category": "new_features",
+      "en": "/report opens a short private form: what happened, in which command and, if you like, a file.",
+      "pt": "O /reportar abre um formulário curto e privado: o que aconteceu, em qual comando e, se quiser, um arquivo.",
+      "evidence": "/report opens a form: what happened, which command"
+    },
+    {
+      "pr": 69,
+      "category": "new_features",
+      "en": "When my team looks at a report, whoever sent it hears back by DM: in review, resolved or needing details.",
+      "pt": "Quando a minha equipe olha um report, quem mandou fica sabendo por DM: em análise, resolvido ou precisando de detalhes.",
+      "evidence": "the ticket in the reports channel has three buttons: In review, Resolved and Need details"
+    },
+    {
+      "pr": 70,
+      "category": "new_features",
+      "en": "YouTube Streams is a feature of its own: I post when a stream starts, not when it's scheduled.",
+      "pt": "As Lives do YouTube viraram uma funcionalidade própria: eu aviso quando a live começa, não quando ela é agendada.",
+      "evidence": "A server now hears about a YouTube live when it starts, not as a new video when it is scheduled"
+    },
+    {
+      "pr": 70,
+      "category": "new_features",
+      "en": "With Kick Streams, I post when up to three Kick streamers go live and show how long the stream ran.",
+      "pt": "Com as Lives da Kick, eu aviso quando até três streamers da Kick entram ao vivo e mostro quanto a live durou.",
+      "evidence": "follows up to three Kick streamers per server"
+    },
+    {
+      "pr": 71,
+      "category": "new_features",
+      "en": "With Reaction Roles, you can build up to 3 menus with up to 10 roles each, and each member picks their own.",
+      "pt": "Com os Cargos por Reação, você monta até 3 menus de até 10 cargos, e cada membro escolhe os seus.",
+      "evidence": "posts up to 3 role menus in channels the admin picks"
+    },
+    {
+      "pr": 71,
+      "category": "new_features",
+      "en": "Auto Roles can give a role for time in the server, up to 5 milestones, checked every day at the server's midnight.",
+      "pt": "Os Cargos Automáticos podem dar um cargo pelo tempo de servidor, em até 5 marcos, conferidos todo dia à meia-noite do servidor.",
+      "evidence": "Once a day, at the server's midnight, each member gets the role of the longest time reached"
+    },
+    {
+      "pr": 72,
+      "category": "new_features",
+      "en": "In Birthday Reminders, you can stop members from adding their own birthday.",
+      "pt": "Nos Lembretes de Aniversário, você pode impedir que os membros cadastrem o próprio aniversário.",
+      "evidence": "with it off, /aniversário saves nothing and answers with a red error card"
+    },
+    {
+      "pr": 72,
+      "category": "new_features",
+      "en": "With time roles, you choose whether members stack them or keep only the highest one they reached.",
+      "pt": "Nos cargos por tempo, você escolhe se o membro acumula os cargos ou fica só com o maior que alcançou.",
+      "evidence": "only the highest role reached stays"
+    },
+    {
+      "pr": 72,
+      "category": "new_features",
+      "en": "Reaction Roles can send a private message to whoever picks a role.",
+      "pt": "Os Cargos por Reação podem mandar uma mensagem privada para quem escolhe um cargo.",
+      "evidence": "an optional message to the member who picks a role"
+    },
+    {
+      "pr": 72,
+      "category": "new_features",
+      "en": "Each Reaction Roles menu is either a select that shows the roles a member already has, or reactions with one emoji per role.",
+      "pt": "Cada menu dos Cargos por Reação pode ser de seleção, mostrando os cargos que o membro já tem, ou de reações, com um emoji por cargo.",
+      "evidence": "a menu is either a Menu de seleção"
+    },
+    {
+      "pr": 80,
+      "category": "new_features",
+      "en": "With XP and Levels, members earn XP by chatting and in calls, and you choose what earns more.",
+      "pt": "Com XP e Níveis, os membros ganham XP conversando e em call, e você escolhe o que rende mais.",
+      "evidence": "a message earns 15 to 25 XP once a minute"
+    },
+    {
+      "pr": 80,
+      "category": "new_features",
+      "en": "When someone reaches a level milestone, I announce it right away or in a daily roundup, with a picture of the level.",
+      "pt": "Quando alguém chega num marco de nível, eu anuncio na hora ou num resumo do dia, com uma imagem do nível.",
+      "evidence": "milestones (1, 3, 5, 7, 10, then every 5) are announced at once"
+    },
+    {
+      "pr": 80,
+      "category": "new_features",
+      "en": "In XP and Levels, you give a role per level range and pick the channels, calls and roles that earn no XP.",
+      "pt": "Em XP e Níveis, você dá um cargo por faixa de nível e escolhe canais, calls e cargos que não ganham XP.",
+      "evidence": "Channels, calls and roles can be left without XP."
+    },
+    {
+      "pr": 80,
+      "category": "new_features",
+      "en": "/profile shows your profile only to you, with Edit profile, or another member's profile in the channel.",
+      "pt": "O /perfil mostra o seu perfil só para você, com Editar perfil, ou o de outro membro no canal.",
+      "evidence": "/perfil answers the member's own profile privately, with Editar perfil"
+    },
+    {
+      "pr": 80,
+      "category": "new_features",
+      "en": "/leaderboard shows who's on top this week, this month or all time, with a podium for the top three.",
+      "pt": "O /ranking mostra quem está no topo na semana, no mês ou desde sempre, com um pódio dos três primeiros.",
+      "evidence": "/ranking shows the week, the month or all time, the podium of the first three"
+    },
+    {
+      "pr": 81,
+      "category": "new_features",
+      "en": "With Word Blocking, I keep a rule in Discord's AutoMod, so a blocked word is stopped before anyone sees it.",
+      "pt": "Com o Bloqueio de Palavras, eu mantenho uma regra no AutoMod do Discord, e a palavra é barrada antes de alguém ver.",
+      "evidence": "so a message with a blocked word is stopped before anyone sees it"
+    },
+    {
+      "pr": 81,
+      "category": "new_features",
+      "en": "Word Blocking catches the exact word, words that start with it, or any word that contains it.",
+      "pt": "O Bloqueio de Palavras pega a palavra exata, as que começam com ela ou qualquer uma que a contenha.",
+      "evidence": "only the exact word, the default; the words that start with it; any word that contains it"
+    },
+    {
+      "pr": 81,
+      "category": "new_features",
+      "en": "/moderation clear shows how many messages your filters catch, asks first, then deletes them showing its progress.",
+      "pt": "O /moderação limpar mostra quantas mensagens os seus filtros pegam, pergunta antes e apaga mostrando o progresso.",
+      "evidence": "opens a card of filters, counts what they pick, asks, then deletes it 100 at a time with its progress on screen"
+    },
+    {
+      "pr": 81,
+      "category": "new_features",
+      "en": "In /moderation clear, you filter by amount or period, member, bots, links, images or a text in the message.",
+      "pt": "No /moderação limpar, você filtra por quantidade ou período, membro, bots, links, imagens ou um texto da mensagem.",
+      "evidence": "an optional text the messages must hold"
+    },
+    {
+      "pr": 81,
+      "category": "new_features",
+      "en": "/moderation clear shows every cleanup from the last 90 days, with the month's total.",
+      "pt": "O /moderação limpar mostra as faxinas dos últimos 90 dias, com o total do mês.",
+      "evidence": "lists every cleanup of the last 90 days"
+    },
+    {
+      "pr": 82,
+      "category": "new_features",
+      "en": "Server owners can pick Keiko's Keepers: roles that can set me up too.",
+      "pt": "O dono do servidor pode escolher os Tutores do Keiko: cargos que também podem me configurar.",
+      "evidence": "Server owners can name Gerentes do Keiko, roles that configure Keiko besides Administrator and Manage Server"
+    },
+    {
+      "pr": 82,
+      "category": "new_features",
+      "en": "/commands lists only the commands each person can use, with what each one does.",
+      "pt": "O /comandos lista só os comandos que cada pessoa pode usar, com o que cada um faz.",
+      "evidence": "showing only what the reader can use"
+    },
+    {
+      "pr": 84,
+      "category": "new_features",
+      "en": "/invite posts a card in the channel with a GIF and an Add Keiko link.",
+      "pt": "O /convidar posta um card no canal com um GIF e o link Adicionar o Keiko.",
+      "evidence": "posts a short card in the channel with the badge GIF"
+    },
+    {
+      "pr": 84,
+      "category": "new_features",
+      "en": "My Discord status cycles every 5 to 10 minutes through invites to try me, how many people I keep company and little dog moments.",
+      "pt": "Meu status no Discord muda a cada 5 a 10 minutos entre convites para me usar, quantas pessoas eu acompanho e momentos de cachorro.",
+      "evidence": "Keiko's Discord status rotates through a few lines kept in YAML"
+    },
+    {
+      "pr": 33,
+      "category": "improvements",
+      "en": "When a setup expires, I remove its buttons and say so, instead of going quiet.",
+      "pt": "Quando uma configuração expira, eu tiro os botões e aviso, em vez de ficar em silêncio.",
+      "evidence": "an expired form loses its buttons and says so, instead of dying silently"
+    },
+    {
+      "pr": 36,
+      "category": "improvements",
+      "en": "Auto Roles says who each role list is for and won't save with no role picked.",
+      "pt": "Os Cargos Automáticos dizem para quem é cada lista de cargos e não salvam sem nenhum cargo escolhido.",
+      "evidence": "both default-roles dropdowns say who they are for and the form refuses to save with neither set"
+    },
+    {
+      "pr": 37,
+      "category": "improvements",
+      "en": "On the panel, each setting has its own block with its own Edit button.",
+      "pt": "No painel, cada configuração aparece num bloco próprio, com o seu botão Editar.",
+      "evidence": "Every step becomes its own block on the manager panel, with its own Edit and its own emoji"
+    },
+    {
+      "pr": 38,
+      "category": "improvements",
+      "en": "Welcome Messages and each Twitch streamer or YouTube channel are set up on one card, already filled in, instead of four or six screens.",
+      "pt": "As Mensagens de Boas-Vindas e cada streamer da Twitch ou canal do YouTube se configuram num card só, já preenchido, em vez de 4 ou 6 telas.",
+      "evidence": "Each is now one card whose sections edit the parts, with the defaults already filled in"
+    },
+    {
+      "pr": 39,
+      "category": "improvements",
+      "en": "The StreamElements Commands panel shows how many commands I answer and lists them all.",
+      "pt": "O painel dos Comandos do StreamElements mostra quantos comandos eu respondo e lista todos.",
+      "evidence": "the StreamElements panel says how many commands it answers and lists them"
+    },
+    {
+      "pr": 40,
+      "category": "improvements",
+      "en": "Link Blocking exceptions have their own screen, with Edit and Remove on each one.",
+      "pt": "As exceções do Bloqueio de Links ganharam uma tela própria, com Editar e Remover em cada uma.",
+      "evidence": "the block links exceptions are worked there instead of being printed in full on the panel"
+    },
+    {
+      "pr": 40,
+      "category": "improvements",
+      "en": "Previews show what will be posted for real: the chosen banner and the stream notice as it will look.",
+      "pt": "A pré-visualização mostra o que vai ser postado de verdade: o banner escolhido e o aviso de live como ele vai sair.",
+      "evidence": "the welcome card draws the banner of the design chosen, a notification preview carries the very embed the announcement will have"
+    },
+    {
+      "pr": 44,
+      "category": "improvements",
+      "en": "A large photo from your phone now works as a welcome background.",
+      "pt": "Uma foto grande do celular agora serve de fundo para as boas-vindas.",
+      "evidence": "so a large phone photo still works as a background"
+    },
+    {
+      "pr": 53,
+      "category": "improvements",
+      "en": "You pick channels, roles, modes, time zones and times right on the card.",
+      "pt": "Você escolhe canais, cargos, modos, fusos e horários no próprio card.",
+      "evidence": "Channels, roles, modes, timezones, times and options are chosen right on the card"
+    },
+    {
+      "pr": 53,
+      "category": "improvements",
+      "en": "After you add, edit or remove something, you're back on the updated panel instead of it closing.",
+      "pt": "Depois de adicionar, editar ou remover algo, você volta para o painel atualizado, em vez de ele fechar.",
+      "evidence": "Add, edit and remove done from a panel return to the panel, updated, instead of closing it with a notice"
+    },
+    {
+      "pr": 53,
+      "category": "improvements",
+      "en": "Each list's title shows how many items you've set up out of the maximum.",
+      "pt": "O título de cada lista mostra quantos itens você já configurou do máximo.",
+      "evidence": "The list's title shows how many items are set up out of the maximum."
+    },
+    {
+      "pr": 53,
+      "category": "improvements",
+      "en": "The Birthday Reminders panel lists every birthday in date order.",
+      "pt": "O painel dos Lembretes de Aniversário lista todos os aniversários por data.",
+      "evidence": "The panel lists every birthday in date order, with Adicionar beside the list"
+    },
+    {
+      "pr": 54,
+      "category": "improvements",
+      "en": "In a server, I say everything in its language, even the replies only you can see.",
+      "pt": "Num servidor, eu falo tudo no idioma dele, até as respostas que só você vê.",
+      "evidence": "Everything Keiko says inside a server speaks the saved language"
+    },
+    {
+      "pr": 54,
+      "category": "improvements",
+      "en": "New and edited birthday reminders follow the server's time zone.",
+      "pt": "Os lembretes de aniversário novos ou editados seguem o fuso horário do servidor.",
+      "evidence": "changing the server's time zone changes the zone of birthday reminders created or edited from then on"
+    },
+    {
+      "pr": 54,
+      "category": "improvements",
+      "en": "/setup opens on the server settings, then shows one page per category.",
+      "pt": "O /configurar abre nas configurações do servidor e depois mostra uma página por categoria.",
+      "evidence": "The first page shows the server settings, then Moderação, Notificações and Integrações"
+    },
+    {
+      "pr": 63,
+      "category": "improvements",
+      "en": "Changes to the server settings now show up in the /setup History.",
+      "pt": "As mudanças nas configurações do servidor agora aparecem no Histórico do /configurar.",
+      "evidence": "server settings changes appear in the /configurar History"
+    },
+    {
+      "pr": 67,
+      "category": "improvements",
+      "en": "Pause and Unpause now take one click, with nothing to type.",
+      "pt": "Pausar e Despausar agora levam um clique, sem digitar nada.",
+      "evidence": "Pause and Unpause are one click: the panel redraws in place"
+    },
+    {
+      "pr": 67,
+      "category": "improvements",
+      "en": "History shows each change numbered, with the date, the time and the feature's name.",
+      "pt": "O Histórico mostra cada mudança numerada, com data, hora e o nome da funcionalidade.",
+      "evidence": "History is one numbered field per change, with a Discord timestamp"
+    },
+    {
+      "pr": 67,
+      "category": "improvements",
+      "en": "A click on an expired setup brings an Open again button, even after I restart.",
+      "pt": "Um clique numa configuração expirada traz um botão Abrir de novo, mesmo depois de eu reiniciar.",
+      "evidence": "An expired form answers any later click, even after a restart"
+    },
+    {
+      "pr": 67,
+      "category": "improvements",
+      "en": "When something goes wrong, I say sorry and end with a hint.",
+      "pt": "Quando algo dá errado, eu peço desculpas e termino com uma dica.",
+      "evidence": "errors open with an apology and end with a hint"
+    },
+    {
+      "pr": 69,
+      "category": "improvements",
+      "en": "If a message starts with the prefix but isn't one of my commands, I don't answer.",
+      "pt": "Se uma mensagem começa com o prefixo mas não é um comando meu, eu não respondo.",
+      "evidence": "A prefixed message no command answers gets no reply, in a server or a DM."
+    },
+    {
+      "pr": 69,
+      "category": "improvements",
+      "en": "If your DMs are closed, you still get your report's number and a button to my official server, instead of an error.",
+      "pt": "Quem reporta com a DM fechada recebe o número do report e um botão para o meu servidor oficial, em vez de um erro.",
+      "evidence": "a reporter whose DMs are closed gets the ticket number and a button to Keiko's official server instead of an error"
+    },
+    {
+      "pr": 70,
+      "category": "improvements",
+      "en": "YouTube Videos now posts only videos, and streams get posted once you set up YouTube Streams.",
+      "pt": "Os Vídeos do YouTube agora avisam só vídeos, e as lives passam a ser avisadas quando você configurar as Lives do YouTube.",
+      "evidence": "the video feature now posts only videos"
+    },
+    {
+      "pr": 70,
+      "category": "improvements",
+      "en": "When YouTube or Kick doesn't answer while I look up a channel, I tell you instead of failing.",
+      "pt": "Quando o YouTube ou a Kick não respondem na busca do canal, eu aviso em vez de dar erro.",
+      "evidence": "When YouTube or Kick does not answer while a channel is looked up, the form says so instead of failing."
+    },
+    {
+      "pr": 71,
+      "category": "improvements",
+      "en": "Default Roles is now called Auto Roles, and everything you already set up keeps working.",
+      "pt": "Os Cargos Padrão agora se chamam Cargos Automáticos, e tudo o que você já configurou continua funcionando.",
+      "evidence": "every saved setup keeps working"
+    },
+    {
+      "pr": 71,
+      "category": "improvements",
+      "en": "When you add a time role some members already reached, I ask first and show who will get it.",
+      "pt": "Quando você cria um cargo por tempo que alguns membros já alcançaram, eu pergunto antes e mostro quem vai receber.",
+      "evidence": "a new time role that members are already past asks before giving it, listing who gets each role"
+    },
+    {
+      "pr": 71,
+      "category": "improvements",
+      "en": "If I can't give a role, I tell you as soon as you pick it and explain how to fix it.",
+      "pt": "Se eu não consigo dar um cargo, eu aviso na hora em que você escolhe e explico como resolver.",
+      "evidence": "a role Keiko cannot give is now refused when it is picked on any card, instead of failing later"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "Each setup shows the feature and which step you're on.",
+      "pt": "Cada configuração mostra a funcionalidade e em que passo você está.",
+      "evidence": "a framed Components V2 card that says which feature is being set up and at which step"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "Each setup starts with a GIF of the feature at work, in Portuguese and English.",
+      "pt": "Cada configuração começa com um GIF da funcionalidade em ação, em português e em inglês.",
+      "evidence": "a GIF of the feature at work in a chat"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "A required field that's still empty shows an asterisk.",
+      "pt": "Um campo obrigatório que ainda está vazio aparece com um asterisco.",
+      "evidence": "A required field that is still empty shows an asterisk"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "The review shows every setting in the card's order, each block with its own Edit.",
+      "pt": "A revisão mostra todas as configurações na ordem do card, cada bloco com o seu Editar.",
+      "evidence": "the settings in the order and the groups the cards drew them, each block with its Editar"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "Long lists and History now come in pages, with Previous and Next.",
+      "pt": "Listas longas e o Histórico agora têm páginas, com Anterior e Próxima.",
+      "evidence": "long lists and History turn pages with Anterior and Próxima"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "Before you turn a feature off, I ask and offer to pause it instead.",
+      "pt": "Antes de desativar uma funcionalidade, eu pergunto e ofereço pausar no lugar.",
+      "evidence": "offering the pause instead while the feature is on"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "After Confirm, the last questions and the activation show up on the same message, with a button to open the panel.",
+      "pt": "Depois de Confirmar, as últimas perguntas e a ativação aparecem na mesma mensagem, com um botão para abrir o painel.",
+      "evidence": "asks them one after the other over the setup's own message"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "/setup shows how many features are on in each category.",
+      "pt": "O /configurar mostra quantas funcionalidades estão ligadas em cada categoria.",
+      "evidence": "the categories with how many features are on"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "An empty required field or a repeated item gets one plain line, not a red error.",
+      "pt": "Um campo obrigatório vazio ou um item repetido é avisado numa linha simples, sem erro vermelho.",
+      "evidence": "is one plain line under the screen"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "Stream notices show the platform's real logo and whether the stream is live or over.",
+      "pt": "Os avisos de live mostram o logo de verdade da plataforma e se a live está no ar ou já acabou.",
+      "evidence": "notices show the platform's real logo beside the account"
+    },
+    {
+      "pr": 72,
+      "category": "improvements",
+      "en": "In the texts you write, variables work in Portuguese or English, like {cargo} or {role}.",
+      "pt": "Nos textos que você escreve, as variáveis funcionam em português ou em inglês, como {cargo} ou {role}.",
+      "evidence": "Admin templates accept their placeholders in Portuguese and in English"
+    },
+    {
+      "pr": 76,
+      "category": "improvements",
+      "en": "When I ask you to do something, the message comes with a button that does it.",
+      "pt": "Quando eu peço para você fazer algo, a mensagem já traz um botão que faz isso.",
+      "evidence": "When a message tells the admin to do something, it now carries a button that does it."
+    },
+    {
+      "pr": 76,
+      "category": "improvements",
+      "en": "I refuse a value on the screen where you type it, without erasing what you wrote.",
+      "pt": "Eu recuso um valor na própria tela em que você digita, sem apagar o que você escreveu.",
+      "evidence": "a value Keiko refuses is now refused on the screen where the admin enters it"
+    },
+    {
+      "pr": 76,
+      "category": "improvements",
+      "en": "When something goes wrong, I offer a button to report it, with the failed command already picked.",
+      "pt": "Quando algo dá errado, eu ofereço um botão para reportar, já com o comando que falhou escolhido.",
+      "evidence": "Reportar o problema opens the report's modal with the command that failed already chosen"
+    },
+    {
+      "pr": 78,
+      "category": "improvements",
+      "en": "My texts now read like a person writing on Discord, in Portuguese and English.",
+      "pt": "Meus textos agora soam como uma pessoa escrevendo no Discord, em português e em inglês.",
+      "evidence": "Keiko's copy now reads the way a person writes on Discord, in Portuguese and in English"
+    },
+    {
+      "pr": 78,
+      "category": "improvements",
+      "en": "The notices are now called Twitch Streams, Kick Streams, YouTube Streams and YouTube Videos on every screen.",
+      "pt": "Os avisos agora se chamam Lives da Twitch, Lives da Kick, Lives do YouTube e Vídeos do YouTube em todas as telas.",
+      "evidence": "The notices get the names the owner chose"
+    },
+    {
+      "pr": 78,
+      "category": "improvements",
+      "en": "Moderation commands live under /moderation in English and /moderação in Portuguese.",
+      "pt": "Os comandos de moderação ficam no /moderação em português e no /moderation em inglês.",
+      "evidence": "the parent slash group becomes /moderação and /moderation"
+    },
+    {
+      "pr": 78,
+      "category": "improvements",
+      "en": "Each word means the same thing on every screen.",
+      "pt": "Cada palavra quer dizer a mesma coisa em todas as telas.",
+      "evidence": "a thing should read the same on every screen"
+    },
+    {
+      "pr": 80,
+      "category": "improvements",
+      "en": "To reset XP, I ask on a red card and have you type a confirmation.",
+      "pt": "Para zerar o XP, eu pergunto num card vermelho e peço que você digite a confirmação.",
+      "evidence": "The reset is a red question that asks for \"zerar xp\" typed"
+    },
+    {
+      "pr": 81,
+      "category": "improvements",
+      "en": "When you change Word Blocking, I update the AutoMod rule, and create it again if someone deleted it.",
+      "pt": "Quando você muda o Bloqueio de Palavras, eu atualizo a regra do AutoMod e crio de novo se alguém apagou.",
+      "evidence": "creates it again when someone deleted it in Discord"
+    },
+    {
+      "pr": 82,
+      "category": "improvements",
+      "en": "/setup is the one place to set me up, and its feature option opens the one you want right away.",
+      "pt": "O /configurar é o único lugar para me configurar, e a opção funcionalidade abre direto a que você quer.",
+      "evidence": "opens one feature's setup or panel at once"
+    },
+    {
+      "pr": 82,
+      "category": "improvements",
+      "en": "Members no longer see twelve setup commands in their command list.",
+      "pt": "Os membros não veem mais doze comandos de configuração na lista de comandos.",
+      "evidence": "a server's command list stops showing twelve configuration commands to every member"
+    },
+    {
+      "pr": 82,
+      "category": "improvements",
+      "en": "If someone without permission tries to set me up, I tell them privately who can and how to become one.",
+      "pt": "Quem tenta me configurar sem permissão recebe uma resposta privada dizendo quem pode e como virar um.",
+      "evidence": "A member who tries to configure Keiko gets a private card that says who may and how to become one"
+    },
+    {
+      "pr": 82,
+      "category": "improvements",
+      "en": "/help shows what I can do and where to start.",
+      "pt": "O /ajuda mostra o que eu sei fazer e por onde começar.",
+      "evidence": "becomes a showcase of what Keiko does and where to start"
+    },
+    {
+      "pr": 83,
+      "category": "improvements",
+      "en": "When I join a server, I post a short welcome with a GIF, in the server's language.",
+      "pt": "Quando eu entro num servidor, mando uma mensagem curta de boas-vindas com GIF, no idioma do servidor.",
+      "evidence": "The greeting Keiko posts on joining a server becomes a short welcome with its GIF under the text"
+    },
+    {
+      "pr": 83,
+      "category": "improvements",
+      "en": "/help, /setup, /ping and the admins-only notice now show a GIF.",
+      "pt": "O /ajuda, o /configurar, o /ping e o aviso de que só admins podem usar agora têm um GIF.",
+      "evidence": "shows a GIF under its title, the first page of /configurar a small one beside its title"
+    },
+    {
+      "pr": 84,
+      "category": "improvements",
+      "en": "My team can pin my Discord status or let it change again.",
+      "pt": "A minha equipe pode fixar o meu status no Discord ou deixar que ele volte a mudar.",
+      "evidence": "lets the status rotate again from its next turn, or stops it on the saved status at once"
+    },
+    {
+      "pr": 33,
+      "category": "bug_fixes",
+      "en": "Going back to a card keeps what you already filled in.",
+      "pt": "Voltar para um card mantém o que você já tinha preenchido.",
+      "evidence": "Back onto a card keeps the values (fix)"
+    },
+    {
+      "pr": 33,
+      "category": "bug_fixes",
+      "en": "In a list filtered by member, confirming with nobody picked now shows the whole list instead of doing nothing.",
+      "pt": "Numa lista filtrada por membro, confirmar sem escolher ninguém agora mostra a lista inteira, em vez de ficar sem resposta.",
+      "evidence": "Confirm with nobody chosen now shows every record, and there is a Cancel"
+    },
+    {
+      "pr": 33,
+      "category": "bug_fixes",
+      "en": "When a required option is missing, only the admin sees the error, not the whole channel.",
+      "pt": "Quando falta uma opção obrigatória, só o admin vê o erro, e não o canal inteiro.",
+      "evidence": "error of a card is an ephemeral embed instead of a public"
+    },
+    {
+      "pr": 35,
+      "category": "bug_fixes",
+      "en": "New members still get their welcome when I can't draw the background image.",
+      "pt": "O novo membro recebe as boas-vindas mesmo quando eu não consigo desenhar a imagem de fundo.",
+      "evidence": "a background that cannot be drawn still gets the member a welcome"
+    },
+    {
+      "pr": 36,
+      "category": "bug_fixes",
+      "en": "Editing the streamer in StreamElements Commands now looks up their channel again.",
+      "pt": "Editar o streamer dos Comandos do StreamElements agora busca o canal dele de novo.",
+      "evidence": "the StreamElements channel is fetched again when the streamer is edited"
+    },
+    {
+      "pr": 37,
+      "category": "bug_fixes",
+      "en": "The design gallery opened from the Welcome Messages panel now shows the banners.",
+      "pt": "A galeria de designs aberta pelo painel das Mensagens de Boas-Vindas agora mostra os banners.",
+      "evidence": "the design gallery reached from the manager panel draws the same banners the setup gallery draws; it drew none before"
+    },
+    {
+      "pr": 38,
+      "category": "bug_fixes",
+      "en": "You can now change the welcome banner image after setup.",
+      "pt": "Agora dá para trocar a imagem do banner de boas-vindas depois da configuração.",
+      "evidence": "The welcome banner's image could not be changed after setup"
+    },
+    {
+      "pr": 45,
+      "category": "bug_fixes",
+      "en": "When a command fails, my team hears about it again, which hadn't happened since August.",
+      "pt": "Quando um comando falha, a minha equipe volta a ficar sabendo, o que não acontecia desde agosto.",
+      "evidence": "Failed commands reach the error channel, audit.errors and command.failed again"
+    },
+    {
+      "pr": 45,
+      "category": "bug_fixes",
+      "en": "StreamElements Commands answer every member again, in the server's language and prefix.",
+      "pt": "Os Comandos do StreamElements voltaram a responder todos os membros, no idioma e no prefixo do servidor.",
+      "evidence": "StreamElements replies work again for every member, in the server's language"
+    },
+    {
+      "pr": 46,
+      "category": "bug_fixes",
+      "en": "Each birthday is celebrated once a year in each server.",
+      "pt": "Cada aniversário é comemorado uma vez por ano em cada servidor.",
+      "evidence": "celebrates each birthday once per guild and year from its own guild's reminder"
+    },
+    {
+      "pr": 46,
+      "category": "bug_fixes",
+      "en": "Each YouTube video is announced only once, even if it's edited later.",
+      "pt": "Cada vídeo do YouTube é anunciado uma vez só, mesmo se ele for editado depois.",
+      "evidence": "lets only the first delivery announce"
+    },
+    {
+      "pr": 46,
+      "category": "bug_fixes",
+      "en": "Stream and video notices show your text the way you wrote it, and always include the link.",
+      "pt": "Os avisos de live e de vídeo mostram o seu texto do jeito que você escreveu, e o link sempre vai junto.",
+      "evidence": "everything else, capitals included, is printed as typed"
+    },
+    {
+      "pr": 46,
+      "category": "bug_fixes",
+      "en": "When no server follows a YouTube channel anymore, I stop keeping track of it.",
+      "pt": "Quando nenhum servidor segue mais um canal do YouTube, eu paro de acompanhar esse canal.",
+      "evidence": "unsubscribing a youtuber never deleted its renewal record"
+    },
+    {
+      "pr": 47,
+      "category": "bug_fixes",
+      "en": "What you save takes effect at once, and a feature you turn off stops on the next message.",
+      "pt": "O que você salva vale na hora, e uma funcionalidade desativada para já na próxima mensagem.",
+      "evidence": "A saved change now reaches every reader"
+    },
+    {
+      "pr": 47,
+      "category": "bug_fixes",
+      "en": "/setup now shows correctly whether a feature is paused or turned off.",
+      "pt": "O /configurar agora mostra certinho se uma funcionalidade está pausada ou desativada.",
+      "evidence": "Whether a feature is on now has one record, its saved document"
+    },
+    {
+      "pr": 47,
+      "category": "bug_fixes",
+      "en": "A paused Birthday Reminders opens its panel with Unpause instead of starting over.",
+      "pt": "Os Lembretes de Aniversário pausados abrem o painel com Despausar, em vez de começar do zero.",
+      "evidence": "a paused birthday feature opens its manager panel with Unpause, like every other feature, instead of a fresh setup"
+    },
+    {
+      "pr": 48,
+      "category": "bug_fixes",
+      "en": "New members still get their welcome even if I can't give them their Auto Roles.",
+      "pt": "O novo membro recebe as boas-vindas mesmo se eu não conseguir dar os Cargos Automáticos.",
+      "evidence": "the welcome never came because the roles failed"
+    },
+    {
+      "pr": 48,
+      "category": "bug_fixes",
+      "en": "A server that removed me no longer blocks Twitch stream notices for other servers.",
+      "pt": "Um servidor que me removeu não atrapalha mais os avisos de live da Twitch dos outros servidores.",
+      "evidence": "a server that removed Keiko kept the live from the servers after it"
+    },
+    {
+      "pr": 48,
+      "category": "bug_fixes",
+      "en": "Each Twitch stream is announced only once.",
+      "pt": "Cada live da Twitch é anunciada uma vez só.",
+      "evidence": "a Twitch live is posted once however many deliveries of it overlap"
+    },
+    {
+      "pr": 50,
+      "category": "bug_fixes",
+      "en": "Two panels open at the same time no longer undo each other's changes.",
+      "pt": "Dois painéis abertos ao mesmo tempo não desfazem mais as mudanças um do outro.",
+      "evidence": "with two panels open, one lost the other's addition, brought back a removed streamer, or turned off the other's websites"
+    },
+    {
+      "pr": 50,
+      "category": "bug_fixes",
+      "en": "A channel's notices no longer go missing after a failed save or after pausing and unpausing.",
+      "pt": "Os avisos de um canal não somem mais depois de um erro ao salvar ou de pausar e despausar.",
+      "evidence": "a failed save left a youtuber silenced or a subscription orphaned, and Unpause never subscribed again"
+    },
+    {
+      "pr": 50,
+      "category": "bug_fixes",
+      "en": "When something goes wrong right after your click, you now see the notice, and it clears itself after a moment.",
+      "pt": "Quando algo dá errado logo depois do seu clique, agora você vê o aviso, e ele some sozinho depois de um tempo.",
+      "evidence": "an error sent after a click was already answered now reaches the admin and deletes itself after the delay"
+    },
+    {
+      "pr": 53,
+      "category": "bug_fixes",
+      "en": "Double clicks and slow answers no longer end in a Discord error.",
+      "pt": "Cliques duplos e respostas lentas não terminam mais em erro do Discord.",
+      "evidence": "double clicks and slow answers no longer fail"
+    },
+    {
+      "pr": 56,
+      "category": "bug_fixes",
+      "en": "Turning a feature off no longer pauses a setup another admin saved right after.",
+      "pt": "Desativar uma funcionalidade não pausa mais o que outro admin salvou logo depois.",
+      "evidence": "Disable no longer pauses a setup another admin saved right after it"
+    },
+    {
+      "pr": 56,
+      "category": "bug_fixes",
+      "en": "A feature button opens even when one of my internal parts doesn't answer.",
+      "pt": "O botão de uma funcionalidade abre mesmo quando uma peça interna minha não responde.",
+      "evidence": "A feature button opens even when Redis does not answer"
+    },
+    {
+      "pr": 61,
+      "category": "bug_fixes",
+      "en": "If a birthday message fails to post, that year's celebration isn't lost.",
+      "pt": "Se a mensagem de aniversário falhar ao postar, a comemoração daquele ano não se perde.",
+      "evidence": "A birthday message that fails to post no longer spends the year"
+    },
+    {
+      "pr": 61,
+      "category": "bug_fixes",
+      "en": "My team's tools no longer delete a birthday by mistake.",
+      "pt": "As ferramentas da minha equipe nunca mais apagam um aniversário por engano.",
+      "evidence": "so they never delete a birthday"
+    },
+    {
+      "pr": 63,
+      "category": "bug_fixes",
+      "en": "I fixed several numbers in my team's reports, and no percentage goes over 100% anymore.",
+      "pt": "Corrigi vários números dos relatórios da minha equipe, e nenhum percentual passa mais de 100%.",
+      "evidence": "the funnel no longer mixes windows"
+    },
+    {
+      "pr": 64,
+      "category": "bug_fixes",
+      "en": "When my team changes my status, the activity line no longer disappears.",
+      "pt": "Quando a minha equipe muda o meu status, a frase de atividade não some mais.",
+      "evidence": "setting the status cleared the activity line until a restart"
+    },
+    {
+      "pr": 64,
+      "category": "bug_fixes",
+      "en": "If one of my prefix commands fails, StreamElements Commands no longer answers in its place.",
+      "pt": "Se um comando meu de prefixo falha, os Comandos do StreamElements não respondem mais no lugar dele.",
+      "evidence": "When Keiko's own prefix reply failed, StreamElements answered the same message"
+    },
+    {
+      "pr": 64,
+      "category": "bug_fixes",
+      "en": "Check Link Blocking and /support show their last line properly, without stray symbols.",
+      "pt": "O Validar Bloqueio de Link e o /suporte mostram a última linha certinha, sem símbolos soltos.",
+      "evidence": "The link check and /support showed their footer with raw backticks"
+    },
+    {
+      "pr": 64,
+      "category": "bug_fixes",
+      "en": "The Birthday Reminders card preview shows the same message I post.",
+      "pt": "A pré-visualização do card dos Lembretes de Aniversário mostra a mesma mensagem que eu posto.",
+      "evidence": "The birthday card preview showed a different message from the one Keiko posts"
+    },
+    {
+      "pr": 64,
+      "category": "bug_fixes",
+      "en": "A Twitch stream with no category no longer shows a None category.",
+      "pt": "Uma live da Twitch sem categoria não aparece mais com a categoria None.",
+      "evidence": "A Twitch live without a category announced a"
+    },
+    {
+      "pr": 65,
+      "category": "bug_fixes",
+      "en": "The Auto Roles sync error no longer points you to a command that doesn't exist.",
+      "pt": "O erro de sincronização dos Cargos Automáticos não indica mais um comando que não existe.",
+      "evidence": "a command that does not exist"
+    },
+    {
+      "pr": 66,
+      "category": "bug_fixes",
+      "en": "What you type shows up as you wrote it, so a server name with braces no longer changes a message.",
+      "pt": "O que você digita aparece do jeito que você escreveu: um nome de servidor com chaves não muda mais a mensagem.",
+      "evidence": "what an admin types is never read as a system value"
+    },
+    {
+      "pr": 67,
+      "category": "bug_fixes",
+      "en": "Discarding an edit saves nothing and no longer leaves a ghost edit in History.",
+      "pt": "Descartar uma edição não salva nada e não deixa mais uma edição fantasma no Histórico.",
+      "evidence": "Discarding an edit opened from a panel closes the question and saves nothing"
+    },
+    {
+      "pr": 67,
+      "category": "bug_fixes",
+      "en": "A panel left open after its feature was deleted no longer saves anything.",
+      "pt": "Um painel que ficou aberto depois que a funcionalidade foi apagada não salva mais nada.",
+      "evidence": "a panel left open after the feature was deleted writes nothing"
+    },
+    {
+      "pr": 69,
+      "category": "bug_fixes",
+      "en": "Picking a language on one of my greetings no longer breaks the buttons on the others.",
+      "pt": "Escolher o idioma numa das minhas mensagens de chegada não quebra mais os botões das outras.",
+      "evidence": "A pick on one greeting no longer breaks the buttons of every other greeting until a restart."
+    },
+    {
+      "pr": 69,
+      "category": "bug_fixes",
+      "en": "A file you send with a report stays available to my team instead of expiring after a day.",
+      "pt": "O arquivo que você manda num report continua disponível para a minha equipe, em vez de expirar em um dia.",
+      "evidence": "its file link died after a day"
+    },
+    {
+      "pr": 72,
+      "category": "bug_fixes",
+      "en": "When Twitch is down, I no longer say the streamer doesn't exist.",
+      "pt": "Quando a Twitch está fora do ar, eu não digo mais que o streamer não existe.",
+      "evidence": "one Twitch account lookup tells a Twitch outage from a streamer Twitch does not know"
+    },
+    {
+      "pr": 72,
+      "category": "bug_fixes",
+      "en": "Time zone flags in Birthday Reminders now show up on Windows.",
+      "pt": "As bandeiras dos fusos horários nos Lembretes de Aniversário agora aparecem no Windows.",
+      "evidence": "time zone flags drawn as Discord's own emoji, readable on Windows"
+    },
+    {
+      "pr": 76,
+      "category": "bug_fixes",
+      "en": "In a setup, a link you type twice is refused instead of quietly replacing the one on the list.",
+      "pt": "Numa configuração, um link repetido é recusado, em vez de trocar sem aviso o que já estava na lista.",
+      "evidence": "a link typed again is refused instead of silently replacing the one listed"
+    },
+    {
+      "pr": 34,
+      "category": "security",
+      "en": "What you write in your settings never goes into my records.",
+      "pt": "O que você escreve nas configurações nunca vai para os meus registros.",
+      "evidence": "The save summary lists step names and counts, never values"
+    },
+    {
+      "pr": 41,
+      "category": "security",
+      "en": "No password is stored inside me: I only get my keys when I start.",
+      "pt": "Nenhuma senha fica guardada dentro de mim: eu só recebo as minhas chaves na hora de ligar.",
+      "evidence": "The image now carries no credential."
+    },
+    {
+      "pr": 44,
+      "category": "security",
+      "en": "Nobody outside my machine can connect to me directly.",
+      "pt": "Ninguém de fora da minha máquina consegue se conectar direto comigo.",
+      "evidence": "The container answers only on localhost, runs under a memory cap with no swap beyond it"
+    },
+    {
+      "pr": 44,
+      "category": "security",
+      "en": "Before I open a picture, I check its type and size and refuse giant ones.",
+      "pt": "Antes de abrir uma imagem, eu confiro o tipo e o tamanho dela e recuso as gigantes.",
+      "evidence": "Picture downloads are checked by type, size and pixel count before they are held or decoded"
+    },
+    {
+      "pr": 45,
+      "category": "security",
+      "en": "I no longer ask Discord to show me who's online, something I never used.",
+      "pt": "Eu não peço mais ao Discord para ver quem está online, coisa que eu nunca usava.",
+      "evidence": "The bot stops asking for presences and for event types nobody reads"
+    },
+    {
+      "pr": 46,
+      "category": "security",
+      "en": "I only accept a birthday reminder that comes from my reminder service and that I created.",
+      "pt": "Eu só aceito um lembrete de aniversário que vem do meu serviço de lembretes e que eu mesmo criei.",
+      "evidence": "This PR makes reminders-api and YouTube's hub prove who they are"
+    },
+    {
+      "pr": 46,
+      "category": "security",
+      "en": "I only accept a new video notice when YouTube signed it, and only for channels I follow.",
+      "pt": "Eu só aceito um aviso de vídeo novo quando ele vem assinado pelo YouTube, e só de canais que eu sigo.",
+      "evidence": "acts only on reminders and videos Keiko owns"
+    },
+    {
+      "pr": 46,
+      "category": "security",
+      "en": "Nobody else can hijack or silence the notices for a YouTube channel you follow.",
+      "pt": "Ninguém de fora consegue sequestrar ou calar os avisos de um canal do YouTube que você segue.",
+      "evidence": "gives the hub a callback per followed channel whose token only Keiko can derive"
+    },
+    {
+      "pr": 48,
+      "category": "security",
+      "en": "The passwords I use with Twitch and YouTube never end up in my records.",
+      "pt": "As senhas que eu uso com a Twitch e o YouTube nunca vão parar nos meus registros.",
+      "evidence": "The Twitch secret travels in the token request's body and the YouTube key in a header, never in a URL."
+    },
+    {
+      "pr": 48,
+      "category": "security",
+      "en": "By default I don't ping @everyone, @here or roles, so nothing a member types can ping everyone through me.",
+      "pt": "Por padrão eu não marco @everyone, @here nem cargos, então nada que um membro escreva consegue marcar todo mundo através de mim.",
+      "evidence": "by default Keiko pings no @everyone, @here or role"
+    },
+    {
+      "pr": 48,
+      "category": "security",
+      "en": "When something goes wrong, what a member wrote never goes into my records.",
+      "pt": "Quando algo dá errado, o que um membro escreveu nunca vai para os meus registros.",
+      "evidence": "Errors record a message's length, never its text."
+    },
+    {
+      "pr": 56,
+      "category": "security",
+      "en": "I updated the parts I depend on that had known security flaws.",
+      "pt": "Troquei por versões corrigidas as peças que eu uso e que tinham falhas de segurança conhecidas.",
+      "evidence": "The dependencies Dependabot flagged move to patched versions"
+    },
+    {
+      "pr": 63,
+      "category": "security",
+      "en": "The technical details of an error are no longer kept in the same place as your settings.",
+      "pt": "Os detalhes técnicos de um erro não ficam mais guardados no mesmo lugar das suas configurações.",
+      "evidence": "tracebacks no longer go to the database"
+    },
+    {
+      "pr": 63,
+      "category": "security",
+      "en": "When my team removes a server for good, I erase everything saved for it.",
+      "pt": "Quando a minha equipe remove um servidor de vez, eu apago tudo o que estava salvo dele.",
+      "evidence": "/admin forget erases every record of the server"
+    },
+    {
+      "pr": 67,
+      "category": "security",
+      "en": "I only ping who you picked in Mention, and an @everyone typed in the message is removed with a warning.",
+      "pt": "Eu só marco quem você escolheu em Mencionar, e um @everyone digitado na mensagem é removido com um aviso.",
+      "evidence": "A @everyone, @here or role typed in a notice or birthday message is removed when it is saved"
+    },
+    {
+      "pr": 67,
+      "category": "security",
+      "en": "A picture the banner wouldn't accept is refused right away, and I keep no copy of it.",
+      "pt": "Uma imagem que o banner não aceitaria é recusada na hora, e eu não guardo cópia dela.",
+      "evidence": "An uploaded picture the banner would refuse (size, pixels or type) is refused with its own message"
+    },
+    {
+      "pr": 69,
+      "category": "security",
+      "en": "Anyone with Manage Server can set me up too, not only Administrators.",
+      "pt": "Quem tem Gerenciar Servidor também pode me configurar, não só os administradores.",
+      "evidence": "whoever holds Administrator or Manage Server passes every gate"
+    },
+    {
+      "pr": 70,
+      "category": "security",
+      "en": "I only accept a Kick notice when Kick signed it, and I handle each one once.",
+      "pt": "Eu só aceito um aviso da Kick quando ele vem assinado pela Kick, e trato cada um uma vez só.",
+      "evidence": "every message is checked against Kick's public key and handled once"
+    },
+    {
+      "pr": 71,
+      "category": "security",
+      "en": "If a Reaction Roles menu has a role that can moderate the server, I warn you, since anyone can take it.",
+      "pt": "Se um menu dos Cargos por Reação tem um cargo que pode moderar o servidor, eu aviso, já que qualquer um pode pegar.",
+      "evidence": "A role that can moderate the server stays in a menu with a warning to the admin, because anyone can take it."
+    },
+    {
+      "pr": 76,
+      "category": "security",
+      "en": "A button meant for admins shows up only for them, and if someone else clicks it, I turn them away.",
+      "pt": "Um botão só para admins aparece só para eles, e eu recuso se outra pessoa clicar.",
+      "evidence": "A button for admins is drawn only for an admin and refused again when someone else clicks it."
+    },
+    {
+      "pr": 81,
+      "category": "security",
+      "en": "Word Blocking needs me to have Manage Server, and if I don't, I explain how to give it to me.",
+      "pt": "O Bloqueio de Palavras precisa que eu tenha Gerenciar Servidor, e se eu não tiver, eu explico como me dar.",
+      "evidence": "without it, the setup and the panel do not open and say how to give it"
+    },
+    {
+      "pr": 81,
+      "category": "security",
+      "en": "/moderation clear only answers moderators and admins.",
+      "pt": "O /moderação limpar só atende moderadores e admins.",
+      "evidence": "answered for moderators (Manage Messages) and admins (Administrator), checked in the code"
+    },
+    {
+      "pr": 82,
+      "category": "security",
+      "en": "Only someone who can Manage Server changes Keiko's Keepers, and @everyone can never be one.",
+      "pt": "Só quem pode Gerenciar Servidor muda os Tutores do Keiko, e o @everyone nunca vira Tutor.",
+      "evidence": "a Gerente reads the list with a line saying only someone who can Manage Server changes it"
+    },
+    {
+      "pr": 82,
+      "category": "security",
+      "en": "A Keeper who isn't an admin can't hand out the Keeper role or roles that moderate or manage the server.",
+      "pt": "Um Tutor que não é admin não consegue dar o cargo de Tutor nem cargos que moderam ou gerenciam o servidor.",
+      "evidence": "A Gerente who is no admin cannot hand out the Gerentes' own role"
+    },
+    {
+      "pr": 86,
+      "category": "security",
+      "en": "My team's internal screens refuse anyone without Administrator.",
+      "pt": "As telas internas da minha equipe recusam quem não tem Administrador.",
+      "evidence": "refuses anyone without Administrator"
+    },
+    {
+      "pr": 86,
+      "category": "security",
+      "en": "My records never carry your server's name or what you typed.",
+      "pt": "Meus registros nunca levam o nome do seu servidor nem o que você digitou.",
+      "evidence": "No log message shows a server's name, only its ID"
+    },
+    {
+      "pr": 86,
+      "category": "security",
+      "en": "If I refuse something you typed, I erase it within 90 days, and what I accept never goes into my records.",
+      "pt": "Se eu recusar algo que você digitou, eu apago em até 90 dias, e o que eu aceito nunca vai para os meus registros.",
+      "evidence": "kept only in the database for 90 days and erased when the server is forgotten"
+    },
+    {
+      "pr": 87,
+      "category": "security",
+      "en": "The numbers I track are counts only and never identify anyone.",
+      "pt": "Os números que eu acompanho são só contagens e nunca identificam ninguém.",
+      "evidence": "Prometheus gets counts, never ids"
+    },
+    {
+      "pr": 34,
+      "category": "reliability",
+      "en": "A setup nobody finishes closes on its own 30 minutes after the last click.",
+      "pt": "Uma configuração abandonada fecha sozinha 30 minutos depois do último clique.",
+      "evidence": "an untouched form closes after 30 minutes"
+    },
+    {
+      "pr": 35,
+      "category": "reliability",
+      "en": "Welcome designs are drawn in the background, so your click is answered first.",
+      "pt": "Os designs de boas-vindas são desenhados em segundo plano, então o seu clique é respondido primeiro.",
+      "evidence": "The gallery's designs are drawn in the background, once, and the click that needs them is answered first"
+    },
+    {
+      "pr": 35,
+      "category": "reliability",
+      "en": "An internal part that hangs no longer leaves a click waiting.",
+      "pt": "Uma peça interna travada não deixa mais um clique esperando.",
+      "evidence": "Redis gets socket timeouts so a hung cache cannot hold a click open"
+    },
+    {
+      "pr": 41,
+      "category": "reliability",
+      "en": "I only get changes when my team publishes a new version.",
+      "pt": "Eu só recebo mudanças quando a minha equipe publica uma versão nova.",
+      "evidence": "merging never deploys: production changes only when a GitHub release is published"
+    },
+    {
+      "pr": 41,
+      "category": "reliability",
+      "en": "My team can bring me back to an earlier version without building me again.",
+      "pt": "A minha equipe consegue me trazer de volta para uma versão anterior sem precisar me montar de novo.",
+      "evidence": "the same workflow deploys it again without rebuilding. That is the rollback."
+    },
+    {
+      "pr": 44,
+      "category": "reliability",
+      "en": "I now run on stable versions of the tools I'm built with.",
+      "pt": "Agora eu rodo em versões estáveis das ferramentas com que eu sou feito.",
+      "evidence": "requirements pin discord.py==2.7.1 instead of a master commit"
+    },
+    {
+      "pr": 44,
+      "category": "reliability",
+      "en": "When I get an update, I finish noting down what was pending before I shut down.",
+      "pt": "Quando eu recebo uma atualização, termino de anotar o que estava pendente antes de desligar.",
+      "evidence": "The deploy now stops the bot with a grace period"
+    },
+    {
+      "pr": 44,
+      "category": "reliability",
+      "en": "If I can't start, my team sees it right away instead of thinking all is well.",
+      "pt": "Se eu não consigo ligar, a minha equipe vê na hora, em vez de achar que está tudo certo.",
+      "evidence": "so a broken release shows up as a restart instead of a healthy-looking container with no bot"
+    },
+    {
+      "pr": 44,
+      "category": "reliability",
+      "en": "After each update, I only count as ready once I'm connected to Discord.",
+      "pt": "Depois de cada atualização, eu só conto como pronto quando já estou conectado ao Discord.",
+      "evidence": "The check after the deploy now waits for the bot to log that it is connected and ready, up to two minutes"
+    },
+    {
+      "pr": 44,
+      "category": "reliability",
+      "en": "The banner goes with the welcome message itself, so servers no longer share one upload limit.",
+      "pt": "O banner vai junto com a mensagem de boas-vindas, então os servidores não dividem mais o mesmo limite de envio.",
+      "evidence": "so the dump channel's rate limit no longer caps every server's welcomes"
+    },
+    {
+      "pr": 46,
+      "category": "reliability",
+      "en": "A malicious YouTube notice can no longer freeze me in every server.",
+      "pt": "Um aviso malicioso do YouTube não consegue mais me travar em todos os servidores.",
+      "evidence": "ran a backtracking regex over the raw body that froze the bot for every server"
+    },
+    {
+      "pr": 46,
+      "category": "reliability",
+      "en": "If one server or member has a problem, the other birthdays still get celebrated.",
+      "pt": "Se um servidor ou membro dá problema, os outros aniversários continuam sendo comemorados.",
+      "evidence": "with failures counted per guild and per member"
+    },
+    {
+      "pr": 46,
+      "category": "reliability",
+      "en": "If YouTube can't take my request to keep following a channel, I try again an hour later.",
+      "pt": "Se o YouTube não conseguir aceitar o meu pedido para continuar seguindo um canal, eu tento de novo uma hora depois.",
+      "evidence": "Keiko retries a YouTube renewal itself, an hour later, when YouTube or the hub cannot take it now"
+    },
+    {
+      "pr": 46,
+      "category": "reliability",
+      "en": "Removing a YouTuber or turning off YouTube Videos never waits on YouTube to answer.",
+      "pt": "Remover um youtuber ou desativar os Vídeos do YouTube não fica mais esperando o YouTube responder.",
+      "evidence": "removing a youtuber or disabling YouTube never waits on YouTube"
+    },
+    {
+      "pr": 47,
+      "category": "reliability",
+      "en": "An old copy of your settings lasts five minutes at most with me, not thirty days.",
+      "pt": "Uma cópia antiga das suas configurações dura no máximo cinco minutos comigo, e não mais trinta dias.",
+      "evidence": "a cached setting lives five minutes instead of thirty days"
+    },
+    {
+      "pr": 47,
+      "category": "reliability",
+      "en": "If the place where I keep settings goes down, I keep using the last ones I read.",
+      "pt": "Se o lugar onde eu guardo as configurações cair, eu continuo usando as últimas que li.",
+      "evidence": "a Mongo outage serves what the process last read from Mongo for as long as it lasts"
+    },
+    {
+      "pr": 48,
+      "category": "reliability",
+      "en": "When an outside service is down, I give up within seconds instead of hanging.",
+      "pt": "Quando um serviço de fora cai, eu desisto em segundos em vez de travar.",
+      "evidence": "a dependency that is down fails in seconds instead of hanging"
+    },
+    {
+      "pr": 48,
+      "category": "reliability",
+      "en": "A slow command no longer slows down the others.",
+      "pt": "Um comando lento não deixa mais os outros lentos.",
+      "evidence": "a slow call slows only its own command"
+    },
+    {
+      "pr": 48,
+      "category": "reliability",
+      "en": "Even when my team's ticket tool fails, your report still reaches them.",
+      "pt": "Mesmo quando o sistema de chamados da minha equipe falha, o seu report chega até ela.",
+      "evidence": "a report Notion refuses or times out on still reaches the team under a Keiko ticket"
+    },
+    {
+      "pr": 49,
+      "category": "reliability",
+      "en": "Opening a feature panel no longer freezes me.",
+      "pt": "Abrir o painel de uma funcionalidade não me trava mais.",
+      "evidence": "a panel opens without freezing the bot, and its cost no longer grows with the number of servers"
+    },
+    {
+      "pr": 49,
+      "category": "reliability",
+      "en": "I keep each streamer's StreamElements commands for a day, so I don't have to ask every time.",
+      "pt": "Eu guardo os comandos de cada streamer do StreamElements por um dia, então não preciso perguntar toda vez.",
+      "evidence": "a streamer's enabled commands are cached for a day"
+    },
+    {
+      "pr": 49,
+      "category": "reliability",
+      "en": "I make a backup every day, locked so only my team can open it.",
+      "pt": "Eu faço uma cópia de segurança todo dia, trancada para que só a minha equipe consiga abrir.",
+      "evidence": "as zips sealed to the age public key, so only the private key opens it"
+    },
+    {
+      "pr": 56,
+      "category": "reliability",
+      "en": "A big server now uses about as much memory as a small one.",
+      "pt": "Um servidor grande agora gasta quase a mesma memória que um pequeno.",
+      "evidence": "a large server costs about the same memory as a small one"
+    },
+    {
+      "pr": 61,
+      "category": "reliability",
+      "en": "I go straight to what belongs to your server, without reading through every other server's.",
+      "pt": "Eu vou direto ao que é do seu servidor, sem ler o de todos os outros.",
+      "evidence": "fails on a whole-collection scan"
+    },
+    {
+      "pr": 61,
+      "category": "reliability",
+      "en": "Your server's language, time zone and prefix keep working even when the place I keep settings goes down.",
+      "pt": "O idioma, o fuso e o prefixo do seu servidor continuam valendo mesmo quando o lugar onde eu guardo as configurações cai.",
+      "evidence": "still served during a Mongo outage"
+    },
+    {
+      "pr": 63,
+      "category": "reliability",
+      "en": "If an update runs into trouble while getting what's saved ready for the new version, I go back to the previous one.",
+      "pt": "Se uma atualização der problema ao ajustar o que está salvo para a versão nova, eu volto para a versão anterior.",
+      "evidence": "starts the old one again if a migration fails"
+    },
+    {
+      "pr": 63,
+      "category": "reliability",
+      "en": "I now read what's saved without tying up a part of me while I wait.",
+      "pt": "Agora eu leio o que está salvo sem prender uma parte de mim só esperando.",
+      "evidence": "Mongo calls no longer go through threads"
+    },
+    {
+      "pr": 64,
+      "category": "reliability",
+      "en": "When something happens in your server and one feature fails, the others keep working.",
+      "pt": "Quando algo acontece no servidor e uma funcionalidade falha, as outras continuam funcionando.",
+      "evidence": "so one failing hook never stops the others"
+    },
+    {
+      "pr": 70,
+      "category": "reliability",
+      "en": "If Kick stops telling me about a streamer, I follow them again within a day.",
+      "pt": "Se a Kick parar de me avisar sobre um streamer, eu volto a seguir ele em até um dia.",
+      "evidence": "A daily pass recreates any subscription Kick dropped."
+    },
+    {
+      "pr": 70,
+      "category": "reliability",
+      "en": "I don't keep checking YouTube, so each stream uses almost none of my YouTube allowance.",
+      "pt": "Eu não fico conferindo o YouTube toda hora, então cada live gasta quase nada do meu limite no YouTube.",
+      "evidence": "a live costs about two quota units"
+    },
+    {
+      "pr": 70,
+      "category": "reliability",
+      "en": "Unfollowing a YouTube channel's videos no longer cuts its stream notices.",
+      "pt": "Deixar de seguir os vídeos de um canal do YouTube não corta mais os avisos de live dele.",
+      "evidence": "unfollowing a channel for its videos must not cut its lives"
+    },
+    {
+      "pr": 71,
+      "category": "reliability",
+      "en": "A long task in one server never holds up YouTube Streams notices.",
+      "pt": "Uma tarefa longa de um servidor nunca atrasa os avisos das Lives do YouTube.",
+      "evidence": "so one server's long pass never holds up the YouTube lives"
+    },
+    {
+      "pr": 72,
+      "category": "reliability",
+      "en": "The pictures on my screens are uploaded once, when I start, and reused after that.",
+      "pt": "As imagens das minhas telas são enviadas uma vez só, quando eu ligo, e depois reaproveitadas.",
+      "evidence": "static pictures (intro GIFs, step strips, previews) are uploaded once at startup and drawn by link"
+    },
+    {
+      "pr": 72,
+      "category": "reliability",
+      "en": "Every click is answered within the three seconds Discord allows, so none ends in an error.",
+      "pt": "Todo clique é respondido dentro dos três segundos que o Discord dá, e nenhum termina em erro.",
+      "evidence": "every click gets an answer within Discord's three seconds"
+    },
+    {
+      "pr": 81,
+      "category": "reliability",
+      "en": "A very long cleanup stops after about 13 minutes and says how far it got.",
+      "pt": "Uma faxina muito longa para depois de uns 13 minutos e diz até onde chegou.",
+      "evidence": "a cleanup stops after about 13 minutes and its result says how far it got"
+    },
+    {
+      "pr": 83,
+      "category": "reliability",
+      "en": "Where I can't attach files, the message goes out without the picture instead of failing.",
+      "pt": "Onde eu não posso anexar arquivos, a mensagem sai sem a imagem em vez de falhar.",
+      "evidence": "goes out without the picture instead of failing"
+    },
+    {
+      "pr": 86,
+      "category": "reliability",
+      "en": "If the nightly backup didn't run, I make it when I start.",
+      "pt": "Se a cópia de segurança da noite não rodou, eu faço assim que ligo.",
+      "evidence": "a missed night is built again when Keiko starts"
+    },
+    {
+      "pr": 88,
+      "category": "reliability",
+      "en": "If an update goes wrong, I go back to the previous version on my own in about three minutes.",
+      "pt": "Se uma atualização minha der errado, eu volto sozinho para a versão anterior em uns três minutos.",
+      "evidence": "puts the previous version back by itself within about three minutes"
+    },
+    {
+      "pr": 88,
+      "category": "reliability",
+      "en": "During an update, I keep the previous version until the new one is ready.",
+      "pt": "Durante uma atualização, eu guardo a versão anterior até a nova estar pronta.",
+      "evidence": "The deploy keeps the previous version until the new one is ready"
+    },
+    {
+      "pr": 88,
+      "category": "reliability",
+      "en": "A new version that crashes right after starting no longer passes as ready.",
+      "pt": "Uma versão nova que cai logo depois de ligar não passa mais como pronta.",
+      "evidence": "The check counts its 30 settle seconds from the poll that first saw READY"
+    },
+    {
+      "pr": 88,
+      "category": "reliability",
+      "en": "When I go back to an earlier version, what's saved matches the backup copy exactly.",
+      "pt": "Quando eu volto para a versão anterior, o que está salvo fica exatamente igual à cópia de segurança.",
+      "evidence": "After a rollback the database is exactly the dump, and the release migrates again from scratch."
+    },
+    {
+      "pr": 34,
+      "category": "logs_metrics",
+      "en": "A save that fails is now counted in analytics.",
+      "pt": "Uma configuração que falha ao salvar agora é contada nas métricas.",
+      "evidence": "a failed commit says so in analytics through the new"
+    },
+    {
+      "pr": 35,
+      "category": "logs_metrics",
+      "en": "A welcome sent with a plain background is recorded as such, so a design that stopped drawing no longer looks healthy.",
+      "pt": "Boas-vindas enviadas com fundo simples são registradas assim, então um design que parou de ser desenhado não parece mais saudável.",
+      "evidence": "a server whose design silently stopped being drawn read as a healthy one"
+    },
+    {
+      "pr": 45,
+      "category": "logs_metrics",
+      "en": "A heartbeat pings an outside monitor while Keiko is connected and measures how late the bot wakes up.",
+      "pt": "Um heartbeat avisa um monitor externo enquanto o Keiko está conectado e mede quanto o bot atrasa para acordar.",
+      "evidence": "A heartbeat cog pings an optional monitor URL while the gateway is connected"
+    },
+    {
+      "pr": 45,
+      "category": "logs_metrics",
+      "en": "Every analytics event, log line and log message names the release that wrote it.",
+      "pt": "Todo evento de métricas, linha de log e mensagem de log diz qual versão o gerou.",
+      "evidence": "APP_VERSION reaches every analytics event"
+    },
+    {
+      "pr": 45,
+      "category": "logs_metrics",
+      "en": "Interactions are counted by outcome with Discord's error code, and the alerts are written down for the team.",
+      "pt": "As interações são contadas por resultado, com o código de erro do Discord, e os alertas ficam escritos para o time.",
+      "evidence": "interactions are counted by outcome with Discord's error code"
+    },
+    {
+      "pr": 45,
+      "category": "logs_metrics",
+      "en": "Webhooks post to the log channels only when they fail; a refused request is counted, with an alert for any refused sender.",
+      "pt": "Os webhooks só postam nos canais de log quando falham; um pedido recusado é contado, com alerta para qualquer remetente recusado.",
+      "evidence": "a request answered with a 4xx posts nothing and is counted by route and status instead, with an alert for any refused sender"
+    },
+    {
+      "pr": 46,
+      "category": "logs_metrics",
+      "en": "The team's error channel hears once before a YouTube subscription Keiko cannot renew lapses.",
+      "pt": "O canal de erros do time é avisado uma vez antes de vencer uma inscrição do YouTube que o Keiko não consegue renovar.",
+      "evidence": "tells the error channel once before a subscription it cannot renew lapses"
+    },
+    {
+      "pr": 48,
+      "category": "logs_metrics",
+      "en": "The team's dashboards show which outside service is slow.",
+      "pt": "Os painéis do time mostram qual serviço externo está lento.",
+      "evidence": "Grafana shows which one is slow"
+    },
+    {
+      "pr": 54,
+      "category": "logs_metrics",
+      "en": "StreamElements Commands now appears in the team's reports.",
+      "pt": "Os Comandos do StreamElements agora aparecem nos relatórios do time.",
+      "evidence": "so StreamElements appears in the reports"
+    },
+    {
+      "pr": 56,
+      "category": "logs_metrics",
+      "en": "A metric reports the size of each structure that can grow, for a memory alert.",
+      "pt": "Uma métrica informa o tamanho de cada estrutura que pode crescer, para um alerta de memória.",
+      "evidence": "reports the size of each structure that can grow, for a memory alert in Grafana"
+    },
+    {
+      "pr": 63,
+      "category": "logs_metrics",
+      "en": "Every event is recorded once, in one format, in the collection that says who caused it.",
+      "pt": "Cada evento é registrado uma vez, num formato só, na coleção que diz quem causou.",
+      "evidence": "Every event is recorded once, in one envelope, in the collection that says who caused it"
+    },
+    {
+      "pr": 63,
+      "category": "logs_metrics",
+      "en": "The change history is written even when product analytics is turned off.",
+      "pt": "O histórico de mudanças é gravado mesmo com as métricas de produto desligadas.",
+      "evidence": "The change history is written even when product analytics is turned off."
+    },
+    {
+      "pr": 63,
+      "category": "logs_metrics",
+      "en": "The team's reports read precomputed numbers instead of scanning raw events.",
+      "pt": "Os relatórios do time leem números já calculados em vez de varrer eventos brutos.",
+      "evidence": "The operator screens read these documents instead of scanning raw events"
+    },
+    {
+      "pr": 80,
+      "category": "logs_metrics",
+      "en": "The team can preview a level up, the daily digest and the podium from the admin tools.",
+      "pt": "O time pode pré-visualizar uma subida de nível, o resumo diário e o pódio pelas ferramentas de admin.",
+      "evidence": "Command.previews for the operator's"
+    },
+    {
+      "pr": 81,
+      "category": "logs_metrics",
+      "en": "Each cleanup is recorded as one event with its counts and filters, never the text typed.",
+      "pt": "Cada faxina é registrada como um evento com contagens e filtros, nunca o texto digitado.",
+      "evidence": "never the text typed"
+    },
+    {
+      "pr": 82,
+      "category": "logs_metrics",
+      "en": "Invite clicks are counted by where the link was shown, with a cap per minute on the public endpoint.",
+      "pt": "Os cliques no convite são contados pelo lugar onde o link apareceu, com limite por minuto no endereço público.",
+      "evidence": "it now records an invite.clicked event with the place"
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "Logs go to Grafana Cloud, searchable for 14 days, and log files, the backup and the monthly archive go to Cloudflare R2.",
+      "pt": "Os logs vão para o Grafana Cloud, com busca por 14 dias, e os arquivos de log, o backup e o arquivo mensal vão para o Cloudflare R2.",
+      "evidence": "Every log line goes to Grafana Cloud Loki, searchable for 14 days."
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "The team's log channels show one card per unit of work: commands of the day with a thread of runs, startup, errors and files.",
+      "pt": "Os canais de log do time mostram um card por unidade de trabalho: comandos do dia com uma thread, inicialização, erros e arquivos.",
+      "evidence": "replaces the log messages with one clean card per unit of work"
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "A daily report covers subscriptions per platform, servers joined and left, commands, jobs and the backup.",
+      "pt": "Um relatório diário cobre inscrições por plataforma, servidores que entraram e saíram, comandos, tarefas e o backup.",
+      "evidence": "with subscriptions per platform, servers joined and left, commands, jobs and the backup"
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "Keiko records each command run: how it was opened, how it ended and, when it stopped, why.",
+      "pt": "O Keiko registra cada execução de comando: como foi aberta, como terminou e, quando parou, por quê.",
+      "evidence": "One document per command run, kept for good"
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "Keiko records who added it to a server, read from the audit log when it joins.",
+      "pt": "O Keiko registra quem o adicionou num servidor, lendo o registro de auditoria quando entra.",
+      "evidence": "Who added Keiko to a server, read from the audit log at join"
+    },
+    {
+      "pr": 86,
+      "category": "logs_metrics",
+      "en": "/admin opens one hub for the team, with health on top and Servers, People, Subscriptions, Keiko and Previews.",
+      "pt": "O /admin abre um painel único para o time, com a saúde no topo e Servidores, Pessoas, Inscrições, Keiko e Pré-visualizações.",
+      "evidence": "opens a hub: health on top, then Servers, People, Subscriptions, Keiko and Previews"
+    },
+    {
+      "pr": 87,
+      "category": "logs_metrics",
+      "en": "Five new counters track runs, setups, servers joined and left, subscription failures and log delivery failures.",
+      "pt": "Cinco contadores novos acompanham execuções, configurações, servidores que entram e saem, falhas de inscrição e de entrega de logs.",
+      "evidence": "adds five bounded counters to the existing Prometheus metrics"
+    },
+    {
+      "pr": 87,
+      "category": "logs_metrics",
+      "en": "A launch dashboard and three alerts live in the repository: no logs for 15 minutes, failures above 5% and high memory.",
+      "pt": "Um painel de lançamento e três alertas ficam no repositório: sem logs por 15 minutos, falhas acima de 5% e memória alta.",
+      "evidence": "keeps a launch dashboard and three alerts in the repository"
+    },
+    {
+      "pr": 87,
+      "category": "logs_metrics",
+      "en": "A failed join or leave card is now reported, so a silent log channel always has a reason.",
+      "pt": "Um card de entrada ou saída que falha agora é reportado, então um canal de log silencioso sempre tem motivo.",
+      "evidence": "The join and leave cards had no report at all"
+    },
+    {
+      "pr": 49,
+      "category": "data",
+      "en": "Each complete month of events is archived for good, anonymous, before the raw events expire.",
+      "pt": "Cada mês completo de eventos é arquivado para sempre, de forma anônima, antes que os eventos brutos expirem.",
+      "evidence": "an anonymous history of the events for good"
+    },
+    {
+      "pr": 61,
+      "category": "data",
+      "en": "The database has versioned migrations that run before each deploy, and the bot refuses to start while one is pending.",
+      "pt": "O banco tem migrações versionadas que rodam antes de cada deploy, e o bot não sobe enquanto alguma estiver pendente.",
+      "evidence": "The bot refuses to start while a migration is pending"
+    },
+    {
+      "pr": 61,
+      "category": "data",
+      "en": "Servers, features, members and followed accounts moved to new collections, organized by who owns the data and how it is read.",
+      "pt": "Servidores, funcionalidades, membros e contas seguidas foram para coleções novas, organizadas por dono do dado e forma de leitura.",
+      "evidence": "every server, feature, member and followed account moves to its new collection, organized by who owns the data and how it is read"
+    },
+    {
+      "pr": 61,
+      "category": "data",
+      "en": "Each server has one settings document and one document per feature, the only record of whether that feature is on.",
+      "pt": "Cada servidor tem um documento de configurações e um por funcionalidade, que é o único registro de se ela está ligada.",
+      "evidence": "enabled is the only record of whether a feature is on"
+    },
+    {
+      "pr": 63,
+      "category": "data",
+      "en": "Configuration changes are kept for good, while activity and interactions last 90 days.",
+      "pt": "As mudanças de configuração ficam guardadas para sempre, e atividade e interações duram 90 dias.",
+      "evidence": "changes never expire, activity and interactions last 90 days"
+    },
+    {
+      "pr": 63,
+      "category": "data",
+      "en": "Every cache key has a role and an expiry, so the cache can be emptied at any time without losing a fact.",
+      "pt": "Toda chave de cache tem um papel e um prazo, então o cache pode ser esvaziado a qualquer hora sem perder nada.",
+      "evidence": "Redis can be emptied at any time without losing a fact"
+    },
+    {
+      "pr": 67,
+      "category": "data",
+      "en": "A migration moves each saved notice's leading mention into the new Mention field and never adds a ping a server did not get before.",
+      "pt": "Uma migração leva a menção do início de cada aviso salvo para o campo Mencionar e nunca cria uma menção que o servidor não recebia.",
+      "evidence": "It never adds a ping a server did not get before"
+    },
+    {
+      "pr": 71,
+      "category": "data",
+      "en": "A migration adds an empty time roles list to every saved Auto Roles setup.",
+      "pt": "Uma migração adiciona uma lista vazia de cargos por tempo em toda configuração salva dos Cargos Automáticos.",
+      "evidence": "data/0009 writes the empty list on saved documents"
+    },
+    {
+      "pr": 72,
+      "category": "data",
+      "en": "Six data migrations bring each feature's saved settings to the new screens, and every server keeps posting what it posts today.",
+      "pt": "Seis migrações de dados adaptam as configurações salvas às telas novas, e cada servidor continua postando o que posta hoje.",
+      "evidence": "every server keeps posting what it posts today"
+    },
+    {
+      "pr": 80,
+      "category": "data",
+      "en": "Members' XP and levels live in a collection of their own.",
+      "pt": "O XP e os níveis dos membros ficam numa coleção própria.",
+      "evidence": "the collection guild.levels in schema/0009_levels.py"
+    },
+    {
+      "pr": 82,
+      "category": "data",
+      "en": "A migration gives every server an empty Keepers list, so the database says what Keiko applies.",
+      "pt": "Uma migração dá a todo servidor uma lista vazia de Tutores, para o banco dizer o que o Keiko aplica.",
+      "evidence": "so the database says what Keiko applies"
+    },
+    {
+      "pr": 85,
+      "category": "data",
+      "en": "Applied database migrations are pinned by hash, so a style change can never stop a database from starting.",
+      "pt": "As migrações de banco já aplicadas ficam presas por hash, então uma mudança de estilo nunca impede um banco de subir.",
+      "evidence": "one reformatted byte would stop every database that applied it"
+    },
+    {
+      "pr": 33,
+      "category": "developer",
+      "en": "The setup engine was rebuilt as a platform, proven against recorded transcripts of every admin path, and the old engine was deleted.",
+      "pt": "O motor das configurações foi refeito como plataforma, validado com transcrições gravadas de todos os caminhos de admin, e o antigo foi apagado.",
+      "evidence": "proves it with golden transcripts of every admin path, cuts the seven forms over, and deletes the old engine"
+    },
+    {
+      "pr": 41,
+      "category": "developer",
+      "en": "The test suite runs on every pull request, on the test runner versions it really needs.",
+      "pt": "Os testes rodam em todo pull request, nas versões do executor de testes que eles realmente precisam.",
+      "evidence": "the test suite runs on every pull request"
+    },
+    {
+      "pr": 43,
+      "category": "developer",
+      "en": "Duplicated helpers were merged into their owner, lint catches unused imports across the app, and a test refuses a second copy.",
+      "pt": "Helpers duplicados foram juntados no dono deles, o lint pega imports sem uso no app todo e um teste recusa uma segunda cópia.",
+      "evidence": "make lint gains ruff check --select F401 over the whole of app/"
+    },
+    {
+      "pr": 50,
+      "category": "developer",
+      "en": "Each feature is declared once and every feature list derives from it, and the panel's logic lives outside the form engine.",
+      "pt": "Cada funcionalidade é declarada uma vez e todas as listas vêm dessa declaração, e a lógica do painel saiu do motor de formulários.",
+      "evidence": "each feature is one FeatureSpec in Feature, and the feature lists (setup, commands, moderation defaults) derive from it"
+    },
+    {
+      "pr": 51,
+      "category": "developer",
+      "en": "Files added for v1 moved to the modules that already hold their context, with no change for servers.",
+      "pt": "Os arquivos criados para a v1 foram para os módulos que já cuidam do mesmo assunto, sem mudança para os servidores.",
+      "evidence": "The files PRs #33 to #47 added, put where their context already lives"
+    },
+    {
+      "pr": 56,
+      "category": "developer",
+      "en": "An opt-in memory soak drives the real code for many rounds and fails if Keiko keeps memory per round.",
+      "pt": "Um teste de memória opcional roda o código real por várias rodadas e falha se o Keiko acumular memória a cada rodada.",
+      "evidence": "fails if Keiko keeps memory per iteration"
+    },
+    {
+      "pr": 61,
+      "category": "developer",
+      "en": "Shared modules moved to their own layer, and a test refuses a command's rule inside a generic module.",
+      "pt": "Os módulos compartilhados ganharam uma camada própria, e um teste recusa a regra de um comando dentro de um módulo genérico.",
+      "evidence": "A test refuses a feature key, a feature word or a command module import in the data layer"
+    },
+    {
+      "pr": 61,
+      "category": "developer",
+      "en": "CI runs the migrations twice on a real replica set and checks the resulting structure.",
+      "pt": "O CI roda as migrações duas vezes num replica set de verdade e confere a estrutura.",
+      "evidence": "CI runs them twice on a replica set and checks the structure"
+    },
+    {
+      "pr": 64,
+      "category": "developer",
+      "en": "Every command lives in one folder reached through a registry, and adding one takes a folder and a line.",
+      "pt": "Cada comando vive numa pasta só, acessada por um registro, e adicionar um comando é uma pasta e uma linha.",
+      "evidence": "Adding a command is one folder and one line"
+    },
+    {
+      "pr": 64,
+      "category": "developer",
+      "en": "Each command's texts live in one bilingual file, and loading stops on a text missing a language or a key written twice.",
+      "pt": "Os textos de cada comando ficam num arquivo bilíngue, e o carregamento para se faltar um idioma ou se uma chave aparecer duas vezes.",
+      "evidence": "loads the copy and stops on a text missing a locale, a key written twice"
+    },
+    {
+      "pr": 64,
+      "category": "developer",
+      "en": "Every YAML file has a schema that refuses unknown fields, and a generated reference documents each field in both languages.",
+      "pt": "Todo arquivo YAML tem um schema que recusa campos desconhecidos, e uma referência gerada documenta cada campo nas duas línguas.",
+      "evidence": "each have a pydantic schema that refuses an unknown field at any level"
+    },
+    {
+      "pr": 65,
+      "category": "developer",
+      "en": "A check fails when any text names a slash command Discord does not register in that language.",
+      "pt": "Uma checagem falha quando um texto cita um comando de barra que o Discord não registra naquele idioma.",
+      "evidence": "fails when Discord does not register that command in the text's language"
+    },
+    {
+      "pr": 66,
+      "category": "developer",
+      "en": "Keiko's YAML references values in one syntax, and a typo fails the build naming the file, the text and the token.",
+      "pt": "O YAML do Keiko referencia valores com uma sintaxe só, e um erro de digitação quebra o build dizendo arquivo, texto e token.",
+      "evidence": "a typo fails the build and names the file, the text and the token"
+    },
+    {
+      "pr": 68,
+      "category": "developer",
+      "en": "A test guard measures coverage, seeds small faults to see which tests catch them, and refuses changes that lose protection.",
+      "pt": "Uma guarda de testes mede a cobertura, injeta pequenas falhas para ver quais testes pegam e recusa mudanças que perdem proteção.",
+      "evidence": "seeds small faults into the code (a flipped condition, a dropped call) and checks which tests catch each one"
+    },
+    {
+      "pr": 68,
+      "category": "developer",
+      "en": "Each command's recorded screens are one YAML book, so a renamed button re-records one line.",
+      "pt": "As telas gravadas de cada comando ficam num livro YAML, então um botão renomeado regrava uma linha só.",
+      "evidence": "now it re-records one line per book"
+    },
+    {
+      "pr": 73,
+      "category": "developer",
+      "en": "Code, settings and texts no flow reaches any more were removed, found by running the suite under coverage.",
+      "pt": "Código, configurações e textos que nenhum fluxo usa mais foram removidos, achados rodando os testes com cobertura.",
+      "evidence": "found by running the whole suite under coverage and checking every caller and every form"
+    },
+    {
+      "pr": 74,
+      "category": "developer",
+      "en": "Keiko's look moved into a design catalog of colors, pictures, buttons and components that the bot reads at startup.",
+      "pt": "O visual do Keiko foi para um catálogo de design com cores, imagens, botões e componentes, que o bot lê ao iniciar.",
+      "evidence": "Keiko's look moves out of the code and into a design catalog"
+    },
+    {
+      "pr": 75,
+      "category": "developer",
+      "en": "The design site shows every screen in both languages, and edits made there are saved into the catalog, the texts or the form.",
+      "pt": "O site de design mostra todas as telas nas duas línguas, e as edições feitas nele são salvas no catálogo, nos textos ou no formulário.",
+      "evidence": "an edit made on a screen is saved through the existing edit API into the catalog, the copy or the form of the working tree"
+    },
+    {
+      "pr": 77,
+      "category": "developer",
+      "en": "CLAUDE.md is the one router for agents, and every rule keeps one home with a pointer from it.",
+      "pt": "O CLAUDE.md é o roteador único para agentes, e cada regra tem um lugar só, com um link a partir dele.",
+      "evidence": "CLAUDE.md becomes the one router, every rule keeps one home and a pointer from the router"
+    },
+    {
+      "pr": 77,
+      "category": "developer",
+      "en": "The hand-written docs shrank from about 200,000 words to about 70,000.",
+      "pt": "A documentação escrita à mão caiu de cerca de 200 mil palavras para cerca de 70 mil.",
+      "evidence": "the docs written by hand fall from about two hundred thousand words to about seventy thousand"
+    },
+    {
+      "pr": 77,
+      "category": "developer",
+      "en": "The maintainer's working conventions are versioned rule files in the repository.",
+      "pt": "As convenções de trabalho do mantenedor viraram arquivos de regras versionados no repositório.",
+      "evidence": "the maintainer's standing conventions, which lived outside the repository, are now versioned rule files"
+    },
+    {
+      "pr": 78,
+      "category": "developer",
+      "en": "The writing-style skill holds a table of the chosen word pairs, so new copy keeps them.",
+      "pt": "A skill de estilo de escrita tem uma tabela dos pares de palavras escolhidos, para os textos novos seguirem.",
+      "evidence": "a vocabulary table in the writing-style skill, so new copy keeps them"
+    },
+    {
+      "pr": 79,
+      "category": "developer",
+      "en": "Every design catalog file follows one layout, separating what people read, what the bot draws and what the tests check.",
+      "pt": "Todo arquivo do catálogo de design segue um formato só, separando o que as pessoas leem, o que o bot desenha e o que os testes checam.",
+      "evidence": "a reader could not tell what the bot reads from what only documents it"
+    },
+    {
+      "pr": 81,
+      "category": "developer",
+      "en": "Tests load copy strictly, so a text key with no words fails instead of showing the key.",
+      "pt": "Os testes carregam os textos em modo estrito, então uma chave sem texto falha em vez de mostrar a chave.",
+      "evidence": "a key that resolves to no words raises where it is read"
+    },
+    {
+      "pr": 85,
+      "category": "developer",
+      "en": "The code style rules apply to the whole tree, and each one is a check that fails the build.",
+      "pt": "As regras de estilo de código valem para a árvore toda, e cada uma é uma checagem que quebra o build.",
+      "evidence": "makes each one a check that fails the build"
+    },
+    {
+      "pr": 86,
+      "category": "developer",
+      "en": "Make targets read the logs from the last 14 days and beyond, and answer seven named data questions.",
+      "pt": "Alvos do make leem os logs dos últimos 14 dias e de antes, e respondem sete perguntas de dados.",
+      "evidence": "answers seven named questions from the recorded data"
+    },
+    {
+      "pr": 88,
+      "category": "developer",
+      "en": "Rehearsal tools run a release on a local VM shaped like the server: the image, the deploy job, the migrations, a memory soak and a rollback drill.",
+      "pt": "Ferramentas de ensaio rodam uma release numa VM local parecida com o servidor: a imagem, o deploy, as migrações, um teste de memória e um rollback.",
+      "evidence": "the restore, the webhook checks, the memory soak against the memory alert's 10 MB a day, and the rollback drill"
+    },
+    {
+      "pr": 88,
+      "category": "developer",
+      "en": "The rehearsal refuses, before any step, an env file that could reach production.",
+      "pt": "O ensaio recusa, antes de qualquer passo, um arquivo de ambiente que poderia alcançar a produção.",
+      "evidence": "a guard that refuses, before any step, an env file that could reach production"
+    },
+    {
+      "pr": 88,
+      "category": "developer",
+      "en": "A test pins the documented rollback's list of databases to the ones the release declares.",
+      "pt": "Um teste prende a lista de bancos do rollback documentado aos que a release declara.",
+      "evidence": "A test pins the documented list to snapshot.json"
+    }
+  ],
+  "skipped": [
+    {
+      "pr": 42,
+      "why": "Only repoints two internal agent skills at the reorganized folders; no code, no behaviour and nothing for servers, admins or the team."
+    },
+    {
+      "pr": 52,
+      "why": "Removes one outdated example from the writing-style skill, the follow-up of the button step that #51 already removed; nothing for servers, admins or the team."
+    }
+  ]
+}
