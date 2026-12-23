@@ -1,14 +1,10 @@
 {
-  "title": "Keiko Bot - Bot de Moderacao e Utilidades para Discord",
-  "description": "Keiko e um bot multifuncional para Discord com moderacao, notificacoes da Twitch/YouTube, mensagens de boas-vindas e muito mais. Gratuito e facil de usar!",
-  "invitePrimary": "Convidar",
-  "inviteSecondary": "Convidar agora",
+  "title": "Keiko Bot: boas-vindas, lives, moderação e XP no seu Discord",
+  "description": "O Keiko é um bot gratuito para Discord que recebe quem chega, avisa das lives, ajuda na moderação, conta XP e abre uma sala para a turma ver a sua tela.",
   "navbar": {
-    "about": "Sobre",
-    "uniqueFeatures": "Diferenciais únicos",
-    "howToUse": "Como utilizar",
-    "features": "Funcionalidades",
-    "support": "Suporte"
+    "support": "Suporte",
+    "closeMenu": "Fechar menu",
+    "openMenu": "Abrir menu"
   },
   "selectLanguage": {
     "title": "Idioma",
@@ -17,114 +13,8 @@
       "Inglês"
     ]
   },
-  "heroSection": {
-    "title": "Keiko Bot",
-    "description": "Um leal companheiro do Discord com moderações, utilidades e alertas! ✨",
-    "chatBallon": {
-      "author": "Keiko",
-      "label": "APP",
-      "message": "Olá, eu sou o Keiko! 🐶"
-    }
-  },
-  "aboutSection": {
-    "title": "Crie uma comunidade incrível com o Keiko!",
-    "description": "O Keiko é mais que um bot, ele é o seu companheiro de aventuras no Discord!",
-    "subtitles": [{
-        "title": "Suporte humano e amigável!",
-        "description": "Com o suporte sempre pronto para dar aquela mãozinha (patinha) com um sorriso! Nos chame utilizando /suporte!"
-      },
-      {
-        "title": "Feito para você e seu servidor sz",
-        "description": "Desde comandos personalizados até mensagens de boas-vindas, o Keiko se adapta ao seu estilo."
-      }
-    ]
-  },
-  "advantageSection": {
-    "title": "Com diferenciais únicos!",
-    "description": "O Keiko tem uma variedade de recursos únicos! Aqui estão alguns dos nossos favoritos",
-    "cta": "Saiba mais (Em breve)",
-    "features": [{
-        "name": "Notificações da Twitch e Youtube",
-        "description": "Notificações de Multiplos Streamers/Youtubers!"
-      },
-      {
-        "name": "Mensagens de boas-vindas",
-        "description": "Mensagens de boas-vindas personalizadas para novos membros!"
-      },
-      {
-        "name": "Multilínguas e traduções",
-        "description": "Suporte a vários idiomas e traduções de mensagens!"
-      },
-      {
-        "name": "Fácil gerenciamento",
-        "description": "Através dos botões do Discord, edite, pause ou desabilite funcionalidades quando necessário, com total flexibilidade e sem complicações."
-      }
-    ],
-    "notifications": [
-      {
-        "description": "Alanzoka está ao vivo na Twitch 🎉",
-        "time": "há 10m"
-      },
-      {
-        "description": "Novo vídeo do Orochinho!",
-        "time": "há 5m"
-      },
-      {
-        "description": "Casimiro está ao vivo! Assista agora em...",
-        "time": "agora"
-      }
-    ],
-    "welcomeMessage": {
-      "title": "Um novo membro chegou! 🎉",
-      "description": "Bem-vindo ao servidor!"
-    },
-    "managementButtons": {
-      "edit": "Editar",
-      "pause": "Pausar",
-      "disable": "Desabilitar"
-    }
-  },
-  "howToUseSection": {
-    "title": "Configure tudo diretamente pelo Discord",
-    "description": "Veja como é fácil chamar o Keiko e já sair se divertindo 🐶",
-    "steps": [{
-        "title": "1. Convide Keiko",
-        "description": "Adicione Keiko ao seu servidor do Discord."
-      },
-      {
-        "title": "2. Utilize os comandos com /",
-        "description": "Use o comando /ajuda para ver todas as funcionalidades."
-      },
-      {
-        "title": "3. Personalize o Keiko",
-        "description": "Ative e personalize as funcionalidades como preferir."
-      }]
-  },
-  "featuresSection": {
-    "title": "Descubra como o Keiko pode te ajudar!",
-    "description": "Veja alguns dos recursos que o Keiko oferece!",
-    "secondTitle": "Pronto para turbinar seu servidor?",
-    "secondDescription": "Moderador, assistente e amigo! O Keiko faz tudo para sua comunidade ficar ainda mais divertida.",
-    "features": [{
-        "name": "Notificações",
-        "description": "Não perca nenhuma live ou vídeo! Keiko te avisa de tudo."
-      },
-      {
-        "name": "Moderações",
-        "description": "Bloqueia links indesejados, dá boas-vindas aos novos membros, adiciona cargos e muito mais!"
-      },
-      {
-        "name": "Traduções",
-        "description": "Quebra a barreira do idioma! O Keiko traduz as mensagens pra você."
-      },
-      {
-        "name": "Suporte",
-        "description": "Sempre pronto para te ajudar com qualquer dúvida que surgir."
-      }
-    ]
-  },
   "footerSection": {
-    "copyRight": "© 2024 Copyright. Todos os direitos reservados.",
+    "copyRight": "© $year Copyright. Todos os direitos reservados.",
     "madeBy": "Feito com ❤️ por @rukasudev",
     "links": [
       "Sobre",
@@ -137,5 +27,917 @@
       "Termos de uso",
       "Política de privacidade"
     ]
+  },
+  "releaseV1": {
+    "meta": {
+      "title": "Keiko v1.0.0: as novidades do bot grátis para Discord",
+      "description": "A v1 do Keiko chegou com tela em grupo, XP e níveis, lives do YouTube e da Kick, cargos por reação e bloqueio de palavras. Veja tudo o que mudou."
+    },
+    "navbar": {
+      "home": "Início",
+      "news": "Novidades",
+      "better": "Configurações",
+      "admins": "Para donos",
+      "changelog": "Todas as mudanças"
+    },
+    "hero": {
+      "invite": "Adicionar o Keiko",
+      "imageAlt": "O Keiko, um corgi laranja de óculos e coleira azul",
+      "celebrate": "$Tap em mim para comemorar!",
+      "changelogLink": "Ver tudo o que mudou"
+    },
+    "news": {
+      "title": "O que chegou na v1",
+      "features": [
+        {
+          "id": "screen_share",
+          "name": "Compartilhar tela em grupo",
+          "description": "Rode o `/tela` numa call e eu abro uma sala para você mostrar a sua tela. A turma toca em Entrar e assiste junto, direto do navegador, no computador ou no celular."
+        },
+        {
+          "id": "levels",
+          "name": "XP e Níveis",
+          "description": "Os membros ganham XP conversando e em call, sobem de nível e podem ganhar cargos por nível. O `/perfil` mostra o progresso, e o `/ranking`, quem está no topo."
+        },
+        {
+          "id": "youtube_live",
+          "name": "Lives do YouTube",
+          "description": "Agora separadas dos vídeos: eu aviso quando a live começa, e não quando ela é agendada."
+        },
+        {
+          "id": "kick",
+          "name": "Lives da Kick",
+          "description": "Aviso quando seus streamers da Kick entram ao vivo, até três por servidor, e marco a live como encerrada, com a duração, quando ela acaba."
+        },
+        {
+          "id": "reaction_roles",
+          "name": "Cargos por Reação",
+          "description": "Até três menus, de seleção ou de reações, em que cada membro escolhe os próprios cargos."
+        },
+        {
+          "id": "tenure_roles",
+          "name": "Cargos por tempo de servidor",
+          "description": "Os Cargos Automáticos também dão um cargo pelo tempo de cada membro no servidor, em até 5 marcos. Para quem já chegou lá, eu pergunto antes de dar."
+        },
+        {
+          "id": "block_words",
+          "name": "Bloqueio de Palavras",
+          "description": "Escolha as palavras e eu mantenho uma regra no AutoMod do Discord: a palavra é barrada antes de alguém ver, com canais e cargos liberados."
+        },
+        {
+          "id": "more",
+          "name": "E mais!",
+          "description": "O `/moderação limpar` e outros truques menores da v1."
+        }
+      ]
+    },
+    "better": {
+      "position": "$n de $total",
+      "countsTitle": "Quantas telas até ativar",
+      "countsDescription": "As telas que você passa para ativar cada comando, sem contar a abertura e a revisão, que as duas versões têm.",
+      "countsHead": [
+        "Comando",
+        "Antes",
+        "Agora"
+      ],
+      "unit": {
+        "one": "1 tela",
+        "other": "$n telas"
+      },
+      "flows": [
+        {
+          "id": "configurar",
+          "name": "`/configurar`",
+          "line": "Antes, uma lista de seis funcionalidades com o comando de cada uma. Agora, um card com quatro categorias e as Configurações do Servidor.",
+          "size": [
+            720,
+            803
+          ],
+          "before": "O /configurar da v0.9: uma lista de seis funcionalidades com o comando de cada uma e um botão por funcionalidade.",
+          "after": "O /configurar da v1: Configurações do Servidor e as categorias Moderação, Notificações, Comunidade e Integrações.",
+          "tab": "/configurar"
+        },
+        {
+          "id": "welcome_messages",
+          "name": "Mensagens de Boas-Vindas",
+          "line": "De 4 telas para 1 card, já preenchido com os meus textos.",
+          "size": [
+            1424,
+            1683
+          ],
+          "before": "As 4 telas das boas-vindas na v0.9: o canal, a galeria de banners, a página de notas e o formulário de cinco campos.",
+          "after": "A tela das boas-vindas na v1: um card com o canal, as mensagens já preenchidas e o banner com prévia.",
+          "tab": "Boas-vindas"
+        },
+        {
+          "id": "reminders_birthday",
+          "name": "Lembretes de Aniversário",
+          "line": "De 5 telas para 1 card, com canal, fuso e horário escolhidos nele mesmo.",
+          "size": [
+            1424,
+            1411
+          ],
+          "before": "As 5 telas dos aniversários na v0.9: o card de configurações, o canal, o fuso horário, o horário e a pergunta do primeiro aniversário.",
+          "after": "A tela dos aniversários na v1: um card com canal, fuso, horário, menção, autocadastro e a mensagem de parabéns.",
+          "tab": "Aniversários"
+        },
+        {
+          "id": "notifications_twitch",
+          "name": "Lives da Twitch",
+          "line": "De 4 telas para 2: o card e o nome do streamer, com a mensagem já pronta.",
+          "size": [
+            1424,
+            1346
+          ],
+          "before": "As 4 telas das Lives da Twitch na v0.9: o canal, o nome do streamer, a página de notas e o formulário de mensagens.",
+          "after": "As 2 telas das Lives da Twitch na v1: o card com canal, streamer, menção e mensagem, e o nome do streamer.",
+          "tab": "Twitch"
+        }
+      ],
+      "counts": [
+        {
+          "name": "Mensagens de Boas-Vindas",
+          "before": 4,
+          "after": 1
+        },
+        {
+          "name": "Lembretes de Aniversário",
+          "before": 5,
+          "after": 1
+        },
+        {
+          "name": "Lives da Twitch",
+          "before": 4,
+          "after": 2
+        },
+        {
+          "name": "Vídeos do YouTube",
+          "before": 4,
+          "after": 2
+        },
+        {
+          "name": "Bloqueio de Links",
+          "before": 3,
+          "after": 2
+        }
+      ],
+      "screens": {
+        "before": {
+          "one": "Antes: 1 tela",
+          "other": "Antes: $n telas"
+        },
+        "after": {
+          "one": "Agora: 1 card",
+          "other": "Agora: $n telas"
+        }
+      },
+      "done": "Pronto",
+      "pause": "Pausar",
+      "play": "Continuar",
+      "tabs": "Comandos"
+    },
+    "try": {
+      "channel": "geral",
+      "used": "você usou",
+      "typing": "Keiko está digitando",
+      "empty": "$Tap em um comando aqui embaixo para falar comigo.",
+      "clear": "Limpar conversa",
+      "pick": "Comandos",
+      "commands": [
+        {
+          "command": "/convidar",
+          "answer": "invite",
+          "hint": "Me levar para outro servidor",
+          "alt": "A resposta do /convidar: Quer me levar para o seu servidor? com o crachá do Keiko e o botão Adicionar o Keiko."
+        },
+        {
+          "command": "/ranking",
+          "answer": "ranking",
+          "hint": "Quem está no topo do servidor",
+          "alt": "A resposta do /ranking: Ranking de XP desde sempre, com você em #3, o pódio do Clube do Pixel com Caio, Duda e Bia, a Luna em quarto e o seletor de período."
+        },
+        {
+          "command": "/ping",
+          "answer": "ping",
+          "hint": "Meu tempo de resposta",
+          "alt": "A resposta do /ping: Pong! Minha latência atual é de 42 ms, com o Keiko dizendo WOOF!"
+        },
+        {
+          "command": "/ajuda",
+          "answer": "help",
+          "hint": "O que eu sei fazer",
+          "alt": "A resposta do /ajuda: Oi, eu sou o Keiko! com o que ele sabe fazer por categoria e os botões Comandos, Suporte e Adicionar o Keiko."
+        }
+      ],
+      "time": "12:00",
+      "replies": {
+        "invite": {
+          "blocks": [
+            {
+              "kind": "section",
+              "text": "## 🏡 Quer me levar para o seu servidor?\nEu dou boas-vindas a quem chega, aviso quando seus streamers favoritos entram ao vivo e ajudo na moderação. É só tocar em **Adicionar o Keiko** aqui embaixo! 🐾"
+            },
+            {
+              "kind": "media",
+              "picture": "invite",
+              "size": [
+                720,
+                405
+              ],
+              "alt": "O Keiko com um crachá escrito novo por aqui, ao lado de uma câmera e de uma foto dele."
+            }
+          ],
+          "buttons": [
+            {
+              "emoji": "🐶",
+              "label": "Adicionar o Keiko",
+              "href": "https://api.keikobot.com/v1/invite?source=release-try"
+            }
+          ]
+        },
+        "ping": {
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "### 🏓 Pong!\nMinha latência atual é de **42 ms** 🐾"
+            },
+            {
+              "kind": "media",
+              "picture": "ping",
+              "size": [
+                720,
+                405
+              ],
+              "alt": "O Keiko sentado, com um balão escrito WOOF!"
+            }
+          ]
+        },
+        "help": {
+          "ephemeral": true,
+          "blocks": [
+            {
+              "kind": "section",
+              "text": "## 🐶 Oi, eu sou o Keiko!\nSou um cãozinho que ajuda a cuidar do seu servidor! Olha só o que eu sei fazer ✨"
+            },
+            {
+              "kind": "media",
+              "picture": "help",
+              "size": [
+                720,
+                405
+              ],
+              "alt": "O Keiko num fundo azul, com um balão escrito Olha só o que eu sei fazer!"
+            },
+            {
+              "kind": "separator"
+            },
+            {
+              "kind": "text",
+              "text": "🛡️ **Moderação** · boas-vindas, cargos e bloqueios\n🔔 **Notificações** · lives, vídeos e aniversários\n🎉 **Comunidade** · XP e níveis\n🔌 **Integrações** · comandos do StreamElements\n🌐 **Utilitário** · tradução de mensagens"
+            },
+            {
+              "kind": "separator"
+            },
+            {
+              "kind": "text",
+              "text": "Toque em **Comandos** para ver o que você pode usar por aqui. E se precisar de *aujuda*, a minha equipe responde no **Suporte** ❤️"
+            },
+            {
+              "kind": "separator"
+            },
+            {
+              "kind": "text",
+              "text": "-# • Use o comando `/reportar` para me contar um bug"
+            }
+          ],
+          "buttons": [
+            {
+              "emoji": "📚",
+              "label": "Comandos"
+            },
+            {
+              "emoji": "💬",
+              "label": "Suporte",
+              "href": "https://api.keikobot.com/v1/support"
+            },
+            {
+              "emoji": "🐶",
+              "label": "Adicionar o Keiko",
+              "href": "https://api.keikobot.com/v1/invite?source=release-try"
+            }
+          ]
+        },
+        "ranking": {
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "## 🏆 Ranking de XP\n📅 **Desde sempre** · 📍 Você está em **#3**!"
+            },
+            {
+              "kind": "media",
+              "picture": "ranking",
+              "size": [
+                720,
+                552
+              ],
+              "alt": "O pódio do Clube do Pixel desde sempre: Caio em primeiro no nível 10, Duda em segundo no nível 5 e Bia em terceiro no nível 4."
+            },
+            {
+              "kind": "text",
+              "text": "🥇 <@Caio> · 🥈 <@Duda> · 🥉 <@Bia>\n**#4** <@Luna> · **Nível 0**"
+            },
+            {
+              "kind": "separator"
+            },
+            {
+              "kind": "text",
+              "text": "-# • Contando desde 02/11/2026"
+            }
+          ],
+          "select": "📅 Desde sempre"
+        }
+      }
+    },
+    "admins": {
+      "changes": [
+        {
+          "name": "Tutores do Keiko",
+          "description": "Escolha os cargos que também podem me configurar."
+        },
+        {
+          "name": "Passo a passo com ilustração",
+          "description": "Cada configuração abre com um GIF e mostra em que passo você está."
+        },
+        {
+          "name": "Um painel por funcionalidade",
+          "description": "Editar, Pausar, Histórico e Estatísticas num lugar só."
+        },
+        {
+          "name": "`/moderação` para moderadores",
+          "description": "Só ações de moderação, para quem pode Gerenciar mensagens."
+        }
+      ],
+      "renamesTitle": "Comandos que mudaram",
+      "renamesHead": [
+        "Antes",
+        "Na v1"
+      ],
+      "renames": [
+        {
+          "category": "Configuração",
+          "before": [
+            "/moderações mensagens boas-vindas",
+            "/moderações cargos padrão",
+            "/moderações bloquear links",
+            "/moderações aniversários lembretes",
+            "/notificações twitch lives",
+            "/notificações youtube vídeos",
+            "/integrações comandos streamelements"
+          ],
+          "after": "/configurar",
+          "note": "com a opção `funcionalidade` para ir direto a uma delas"
+        },
+        {
+          "category": "Moderação",
+          "before": [
+            "/moderações"
+          ],
+          "after": "/moderação",
+          "note": "só com ações de moderação, como o `/moderação limpar`"
+        },
+        {
+          "category": "Ajuda",
+          "before": [
+            "a lista de comandos do /ajuda"
+          ],
+          "after": "/comandos",
+          "note": "só com os comandos que cada pessoa pode usar"
+        }
+      ],
+      "renamesDescription": "Os comandos antigos viraram um só, e cada grupo ficou com o que é dele.",
+      "changesTitle": "Novidades na configuração",
+      "changesDescription": "O que ficou mais fácil para quem cuida do servidor."
+    },
+    "changelog": {
+      "title": "Todas as mudanças da v1",
+      "search": "Buscar",
+      "searchLabel": "Buscar nas mudanças",
+      "all": "Todas",
+      "openAll": "Abrir todas",
+      "closeAll": "Fechar todas",
+      "empty": "Nada encontrado para “$query”.",
+      "clear": "Limpar busca",
+      "shown": "$count mudanças"
+    },
+    "demos": {
+      "channel": "geral",
+      "reset": "Recomeçar",
+      "send": "Enviar",
+      "used": "usou",
+      "ephemeral": "Só você pode ver esta mensagem",
+      "dismiss": "Ignorar mensagem",
+      "typing": "Keiko está digitando",
+      "placeholder": "Conversar em #geral",
+      "footer": "• Use o comando `/reportar` para me contar um bug",
+      "people": {
+        "keiko": "Keiko",
+        "bia": "Bia",
+        "caio": "Caio",
+        "rafa": "Rafa"
+      },
+      "screenShare": {
+        "command": "/tela",
+        "chat": "bia, mostra a build nova pra gente?",
+        "times": [
+          "11:58",
+          "12:00"
+        ],
+        "room": "ID da sala: k7fq2m6xwd3p",
+        "settings": "### Configurações da sala\n🚪 **Quem entra:** Você aprova cada pessoa\n👥 **Lugares:** Até 10 pessoas\n🔑 **Senha:** Sem senha\n⏳ **Encerra:** às 18:00",
+        "edit": "Editar",
+        "draft": {
+          "title": "🖥️ Configure sua sala!",
+          "text": "Eu só posto o convite no canal quando você tocar em **Iniciar sala**! 🐶",
+          "start": "Iniciar sala",
+          "history": "Minhas salas"
+        },
+        "live": {
+          "title": "📡 Sua sala está no ar!",
+          "text": "O convite já está no canal, agora é só tocar em **Ir para a sala** e compartilhar a tela! 🐶",
+          "rows": "📨 **Link de convite:** https://tela.keiko.test/k7fq2m6xwd3p\n👀 **Na sala agora:** Ninguém ainda",
+          "go": "Ir para a sala",
+          "copy": "Copiar link",
+          "history": "Minhas salas",
+          "end": "Encerrar sala"
+        },
+        "invite": {
+          "title": "🍿 Vamos assistir juntos?",
+          "text": "Opa! <@Bia> abriu uma sala para compartilhar a tela! Toque em **Entrar** e assista pelo navegador, no computador ou no celular. ✨",
+          "people": "👥 Ninguém chegou ainda, seja o primeiro!",
+          "expires": "• A sala expira às 18:00 (UTC-3)",
+          "enter": "Entrar",
+          "copy": "Copiar link"
+        },
+        "hints": {
+          "idle": "$Tap em Enviar para usar o `/tela`.",
+          "typing": "",
+          "draft": "$Tap em Iniciar sala para postar o convite no canal.",
+          "live": "Pronto, o convite chegou no canal para a turma.",
+          "starting": "Estou postando o convite no canal."
+        },
+        "notes": {
+          "idle": "Eu respondo com o card da sala, que só você vê.",
+          "draft": "O convite só vai para o canal quando você inicia a sala."
+        },
+        "enter": "No Discord, o Entrar abre a sala no navegador.",
+        "elsewhere": "No Discord, esse botão funciona de verdade.",
+        "guides": {
+          "send": "$Tap em Enviar",
+          "start": "$Tap em Iniciar sala",
+          "enter": "$Tap em Entrar"
+        }
+      },
+      "levels": {
+        "chat": [
+          "gg, pessoal! que partida 🎮",
+          "bora mais uma?"
+        ],
+        "times": [
+          "21:02",
+          "21:03"
+        ],
+        "title": "🔥 Subiu de nível!",
+        "text": "Parabéns, <@Bia>! Você alcançou o **nível 5** no Clube do Pixel! 🐶",
+        "footer": "• Dê os parabéns reagindo abaixo!",
+        "alt": "O desenho do nível 5 da Bia no Clube do Pixel: a foto dela num aro laranja, com confetes.",
+        "cheer": "Reagir com fogo",
+        "hints": {
+          "idle": "Escreva uma resposta para o Caio e envie.",
+          "up": "Você subiu de nível. Reaja ao meu aviso para dar os parabéns."
+        },
+        "notes": {
+          "idle": "Cada mensagem vale XP, e eu aviso no canal quando alguém sobe de nível.",
+          "up": "Você subiu de nível, e eu postei o aviso no canal."
+        },
+        "guides": {
+          "type": "Digite qualquer coisa no chat",
+          "send": "$Tap em Enviar",
+          "cheer": "Reaja para dar os parabéns"
+        }
+      },
+      "youtube": {
+        "chat": "tem live da duda hoje?",
+        "times": [
+          "19:55",
+          "20:00"
+        ],
+        "content": "<@everyone> Duda Music está ao vivo! https://www.youtube.com/watch?v=pT6wN1xYc3J",
+        "author": "Duda Music",
+        "title": "Live de sábado: tocando os pedidos do chat 🎸",
+        "online": "🟢 Ao vivo",
+        "offline": "🔴 Live encerrada | ⌛️ Duração: $duration",
+        "stamp": "Hoje às 20:00",
+        "watch": "Assistir no YouTube",
+        "alt": "A capa da live de sábado da Duda Music.",
+        "start": "Começar a live",
+        "end": "Encerrar a live",
+        "again": "Começar outra live",
+        "liveFor": "Ao vivo há $time",
+        "hints": {
+          "idle": "Comece a live da Duda e veja o meu aviso.",
+          "live": "Encerre a live quando quiser e veja o aviso mudar.",
+          "ended": "Marquei a live como encerrada, com quanto tempo ela durou."
+        },
+        "notes": {
+          "idle": "Quando a live da Duda começa, eu aviso no canal.",
+          "live": "Quando a live acaba, eu atualizo o mesmo aviso."
+        },
+        "guides": {
+          "start": "$Tap em Começar a live",
+          "end": "$Tap em Encerrar a live"
+        }
+      },
+      "kick": {
+        "chat": "a luna vai tentar o recorde hoje?",
+        "times": [
+          "13:56",
+          "14:00"
+        ],
+        "content": "<@everyone> lunaplays está ao vivo! https://kick.com/lunaplays",
+        "author": "lunaplays",
+        "title": "Speedrun de sábado: rumo ao recorde!",
+        "fields": [
+          {
+            "name": "Categoria",
+            "value": "Forza Horizon 5"
+          }
+        ],
+        "online": "🟢 Ao vivo",
+        "offline": "🔴 Live encerrada | ⌛️ Duração: $duration",
+        "stamp": "",
+        "watch": "Assistir na Kick",
+        "alt": "A capa da live de sábado da lunaplays.",
+        "start": "Começar a live",
+        "end": "Encerrar a live",
+        "again": "Começar outra live",
+        "liveFor": "Ao vivo há $time",
+        "hints": {
+          "idle": "Comece a live da Luna e veja o meu aviso.",
+          "live": "Encerre a live quando quiser e veja o aviso mudar.",
+          "ended": "Marquei a live como encerrada, com quanto tempo ela durou."
+        },
+        "notes": {
+          "idle": "Quando a live da Luna começa, eu aviso no canal.",
+          "live": "Quando a live acaba, eu atualizo o mesmo aviso."
+        },
+        "guides": {
+          "start": "$Tap em Começar a live",
+          "end": "$Tap em Encerrar a live"
+        }
+      },
+      "reactionRoles": {
+        "times": [
+          "15:41",
+          "15:47"
+        ],
+        "kindLabel": "Tipo do menu",
+        "kinds": {
+          "select": "Menu de seleção",
+          "reactions": "Reações"
+        },
+        "title": "🎮 Escolha seus jogos",
+        "selectText": "Clique em **Escolher meus cargos** para pegar ou largar um cargo!",
+        "pick": "Escolher meus cargos",
+        "open": "Seus cargos deste menu estão marcados abaixo. Mude e eu atualizo na hora!",
+        "placeholder": "Escolher cargos",
+        "given": "Parabéns, <@Bia>! Você recebeu o cargo $roles! 🐶",
+        "holds": "Agora você tem: $roles",
+        "none": "Agora você não tem nenhum cargo deste menu.",
+        "reactionsText": "Reaja com o emoji do cargo que você quer!",
+        "reactionsHow": "Reaja com o emoji de um cargo para pegar ele, e tire a reação para largar.",
+        "roles": [
+          {
+            "name": "Valorant",
+            "emoji": "🎯",
+            "color": "#fa4454"
+          },
+          {
+            "name": "LoL",
+            "emoji": "⚔️",
+            "color": "#c8aa6e"
+          },
+          {
+            "name": "Minecraft",
+            "emoji": "⛏️",
+            "color": "#62b33a"
+          },
+          {
+            "name": "Roblox",
+            "emoji": "🧱",
+            "color": "#4f97f9"
+          }
+        ],
+        "yours": "Seus cargos: $roles",
+        "hints": {
+          "select": "$Tap em Escolher meus cargos e pegue um jogo.",
+          "reactions": "Nas reações eu não mando mensagem: $tap numa reação e veja o cargo chegar no perfil.",
+          "landed": "Pronto, o cargo chegou no perfil da Bia. Tire a reação e eu tiro o cargo."
+        },
+        "notes": {
+          "select": "Cada membro escolhe os próprios cargos, sem pedir para um admin.",
+          "reactions": "Nas reações eu não mando mensagem: o cargo chega direto no perfil."
+        },
+        "profile": {
+          "caption": "O perfil da Bia no servidor, onde o cargo aparece:",
+          "handle": "bia.costa",
+          "since": "Membro desde",
+          "date": "12 de mar. de 2025",
+          "roles": "Cargos",
+          "base": {
+            "name": "Membros",
+            "color": "#99aab5"
+          }
+        },
+        "guides": {
+          "pick": "$Tap em Escolher meus cargos",
+          "choose": "Escolha um jogo",
+          "react": "$Tap numa reação"
+        }
+      },
+      "tenure": {
+        "server": "Clube do Pixel",
+        "timeLabel": "Tempo do Rafa no servidor",
+        "steps": [
+          "1 dia",
+          "1 semana",
+          "2 semanas",
+          "1 mês",
+          "3 meses",
+          "6 meses",
+          "1 ano",
+          "2 anos"
+        ],
+        "rungs": [
+          {
+            "at": 2,
+            "role": "Frequentes",
+            "color": "#3ba55c"
+          },
+          {
+            "at": 4,
+            "role": "Veteranos",
+            "color": "#4f97f9"
+          },
+          {
+            "at": 6,
+            "role": "Lendas",
+            "color": "#fc9842"
+          }
+        ],
+        "base": {
+          "name": "Membros",
+          "color": "#99aab5"
+        },
+        "handle": "rafa.gg",
+        "since": "No servidor há",
+        "roles": "Cargos",
+        "ladderTitle": "⏳ Cargos por tempo",
+        "rung": "$role: mais de $time",
+        "stackLabel": "Acumular cargos por tempo",
+        "stack": {
+          "yes": "Sim",
+          "no": "Não"
+        },
+        "night": {
+          "none": "Todo dia, quando vira o dia no servidor, eu confiro há quanto tempo cada membro está aqui. O Rafa ainda não completou nenhum marco.",
+          "give": "Virou o dia e o Rafa completou o marco: dei $role para ele. Não mando mensagem, o cargo aparece direto no perfil.",
+          "swap": "Virou o dia e o Rafa completou o marco: dei $role e tirei $old, porque os cargos não acumulam."
+        },
+        "hints": {
+          "idle": "Arraste o tempo e veja os cargos chegando no perfil do Rafa.",
+          "moved": "Para quem já tem o tempo quando você ativa, eu pergunto antes de dar os cargos."
+        },
+        "notes": {
+          "idle": "Os cargos chegam no perfil do Rafa conforme o tempo dele no servidor."
+        },
+        "guide": "Arraste o tempo"
+      },
+      "blockWords": {
+        "command": "/configurar",
+        "times": [
+          "20:36",
+          "20:38"
+        ],
+        "setup": {
+          "title": "🔇 Configurando Bloqueio de Palavras",
+          "text": "Eu peço ao AutoMod do Discord para bloquear as palavras que você não quer aqui, antes de alguém ver a mensagem!",
+          "words": {
+            "label": "🔤 **Palavras bloqueadas** \\*",
+            "description": "Admins e quem pode **Gerenciar servidor** passam direto pelo AutoMod, então teste com uma conta de membro!",
+            "button": "Editar palavras"
+          },
+          "empty": "Em branco",
+          "match": {
+            "label": "🎯 **Como eu comparo as palavras**",
+            "value": "Só a palavra exata"
+          },
+          "answer": {
+            "label": "💬 **Minha resposta ao bloquear**",
+            "value": "Opa! Essa palavra não é permitida aqui. 🐶",
+            "button": "Personalizar resposta"
+          },
+          "channels": {
+            "label": "#️⃣ **Canais permitidos** (opcional)",
+            "value": "<#memes>"
+          },
+          "roles": {
+            "label": "🏷️ **Cargos permitidos** (opcional)",
+            "value": "<@&Moderadores>"
+          },
+          "step": "• Passo 2 de 3 | Use o comando `/reportar` para me contar um bug",
+          "next": "Avançar",
+          "back": "Voltar"
+        },
+        "modal": {
+          "title": "🔤 Palavras bloqueadas",
+          "label": "As palavras que eu bloqueio",
+          "description": "Uma palavra ou expressão por linha.",
+          "placeholder": "nitro grátis",
+          "submit": "Enviar",
+          "cancel": "Cancelar"
+        },
+        "review": {
+          "title": "✅ Tudo certo?",
+          "text": "Esse é o resumo das suas escolhas até aqui. Tudo certo para eu ativar a funcionalidade **Bloqueio de Palavras** com as configurações abaixo? 🐶",
+          "lines": "🔤 **Palavras bloqueadas:** $words\n🎯 **Como eu comparo as palavras:** Só a palavra exata\n💬 **Minha resposta ao bloquear**\n> Opa! Essa palavra não é permitida aqui. 🐶\n#️⃣ **Canais permitidos** (opcional): <#memes>\n🏷️ **Cargos permitidos** (opcional): <@&Moderadores>",
+          "edit": "Editar",
+          "step": "• Passo 3 de 3 | Use o comando `/reportar` para me contar um bug",
+          "confirm": "Confirmar",
+          "back": "Voltar"
+        },
+        "enabled": {
+          "title": "🎉 Funcionalidade ativada com sucesso!",
+          "text": "Ativei a funcionalidade **Bloqueio de Palavras** em 20 de dezembro de 2026 20:38, a pedido de <@Bia>! 🚀\n\nPara fazer alterações ou desativar, use o `/configurar` 🔄",
+          "panel": "Abrir painel do comando"
+        },
+        "caught": "A palavra “$word” foi bloqueada antes de alguém ver.",
+        "hints": {
+          "card": "Comece pelas palavras: $tap em Editar palavras.",
+          "modal": "Escreva a palavra que você quer bloquear e $tap em Enviar.",
+          "next": "Pronto, a palavra está no card. $Tap em Avançar.",
+          "review": "Confira o resumo e $tap em Confirmar.",
+          "test": "Agora mande uma mensagem com “$word”. Você está no chat como o Caio, um membro, porque admins passam direto pelo AutoMod.",
+          "passed": "Essa passou, porque não tem “$word”. Tente com a palavra.",
+          "blocked": "Bloqueada! O AutoMod barrou a mensagem antes de alguém ver, com a minha resposta."
+        },
+        "notes": {
+          "card": "Comece pelas palavras que você quer bloquear.",
+          "modal": "Até 5 palavras, separadas por vírgula ou uma por linha.",
+          "next": "Pronto, a palavra está no card.",
+          "review": "Este é o resumo antes de eu ativar o bloqueio.",
+          "test": "Você está no chat como o Caio, um membro, porque admins passam direto pelo AutoMod.",
+          "passed": "Essa passou, porque não tem “$word”."
+        },
+        "guides": {
+          "edit": "$Tap em Editar palavras",
+          "word": "Digite uma palavra",
+          "submit": "$Tap em Enviar",
+          "next": "$Tap em Avançar",
+          "confirm": "$Tap em Confirmar",
+          "type": "Digite $word",
+          "send": "$Tap em Enviar"
+        },
+        "automod": "Esta mensagem não pode ser publicada porque tem conteúdo bloqueado por esta comunidade.",
+        "learnMore": "Saiba mais"
+      },
+      "more": {
+        "hint": "$Tap num card para ver a tela de verdade.",
+        "note": "São as telas de verdade, do jeito que aparecem no Discord.",
+        "open": "Ver a tela",
+        "back": "Voltar",
+        "screens": [
+          {
+            "image": "clear_messages",
+            "height": 940,
+            "name": "`/moderação limpar`",
+            "text": "O `/moderação limpar` conta as mensagens, pergunta antes de apagar e guarda o histórico de cada faxina.",
+            "alt": "O cartão do /moderação limpar: como eu escolho as mensagens, quantas eu leio, de quem, quais e com que texto, com os botões Avançar, Histórico e Cancelar."
+          }
+        ],
+        "items": [
+          {
+            "name": "`/reportar`",
+            "text": "Um formulário curto e privado, e a resposta do time chega pela DM."
+          },
+          {
+            "name": "Pré-visualizar",
+            "text": "Veja as boas-vindas, o aviso de live e o aniversário antes de ativar."
+          },
+          {
+            "name": "Mencionar",
+            "text": "Escolha quem eu marco nos avisos: ninguém, @everyone, @here ou cargos."
+          },
+          {
+            "name": "Estatísticas",
+            "text": "Cada painel mostra o que eu fiz nos últimos dias."
+          },
+          {
+            "name": "`/comandos`",
+            "text": "Só os comandos que cada pessoa pode usar, página por página."
+          },
+          {
+            "name": "WOOF!",
+            "text": "Me mencione numa mensagem e eu reajo, às vezes com um WOOF."
+          }
+        ],
+        "guide": "$Tap num card"
+      }
+    },
+    "cta": {
+      "title": "Pronto para testar a v1?",
+      "description": "Me leve para o seu servidor.",
+      "imageAlt": "O Keiko segurando uma fatia de bolo"
+    },
+    "hood": {
+      "points": [
+        {
+          "id": "faster",
+          "title": "Mais rápido",
+          "line": "Sou bem mais rápido e não perco mais nenhum clique acelerado nos meus painéis."
+        },
+        {
+          "id": "sturdier",
+          "title": "Mais robusto",
+          "line": "Agora sei exatamente quando estou falhando e chamo a minha equipe de dev automaticamente."
+        },
+        {
+          "id": "smarter",
+          "title": "Mais inteligente",
+          "line": "Quando algo dá errado, dou um retorno mais inteligente e explico como resolver de um jeito prático e didático."
+        }
+      ]
+    },
+    "journey": {
+      "chapter": "Capítulo $n",
+      "chapters": [
+        {
+          "id": "news",
+          "label": "Novidades",
+          "title": "Aprendi muuuitas coisas legais, dá uma olhadinha",
+          "line": "Sete funcionalidades novas e mais uns truques. Teste de forma interativa abaixo."
+        },
+        {
+          "id": "better",
+          "label": "Configurações",
+          "title": "Configurar ficou fácil",
+          "line": "Menos telas e tudo num card já pré-preenchido."
+        },
+        {
+          "id": "try",
+          "label": "Experimente",
+          "title": "Quer experimentar?",
+          "line": "Dá uma olhadinha nas minhas respostas de verdade, do jeito que chegam no Discord."
+        },
+        {
+          "id": "admins",
+          "label": "Para donos",
+          "title": "Quem cuida do servidor ganhou um lugar só",
+          "line": "Um comando para tudo, e cada grupo com o que é dele."
+        },
+        {
+          "id": "hood",
+          "label": "No geral",
+          "title": "Eu fiquei melhor no geral",
+          "line": "Três coisas que você vai sentir no dia a dia."
+        },
+        {
+          "id": "changelog",
+          "label": "Mudanças",
+          "title": "Cada passo do caminho",
+          "line": "Todas as mudanças da v1, por categoria."
+        }
+      ],
+      "intro": {
+        "from": "v0.9",
+        "to": "v1.0.0",
+        "title": "A jornada até a v1",
+        "lines": [
+          "$changes mudanças.",
+          "$features funcionalidades novas.",
+          "E um Keiko bem mais esperto."
+        ],
+        "one": {
+          "changes": "$changes mudança.",
+          "features": "$features funcionalidade nova."
+        },
+        "bubble": "WOOF WOOF!",
+        "confetti": "Soltar confete",
+        "scroll": "Role para começar a jornada"
+      }
+    },
+    "verbs": {
+      "click": "Clique",
+      "tap": "Toque"
+    }
   }
 }

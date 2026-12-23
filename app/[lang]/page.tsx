@@ -1,33 +1,23 @@
-import HeroSection from './hero-section'
-import AboutSection from './about-section'
-import AdvantageSection from './advantages-section'
-import HowToUseSection from './how-to-use-section'
-import FeaturesSection from './features-section'
-import FooterSection from './footer-section'
-import { getDictionary, Locale } from '@/dictionaries'
-import { I18nProvider } from '@/providers/i18nProvider'
+import Home from '@/components/home'
+import { HomeShell } from '@/components/home/home-shell'
+import { videoSchema } from '@/components/home/video-schema'
+import { JsonLd } from '@/components/json-ld'
+import { Locale, getHomeCopy } from '@/dictionaries'
+import { V1_RELEASED_ON } from '@/lib/site'
 
-type Props = {
-  params: {
-    lang: Locale
-  }
-}
-
-export default async function Home({ params: { lang } }: Props) {
-  const dictionary = await getDictionary(lang)
+export default async function HomePage({
+  params: { lang },
+}: {
+  params: { lang: Locale }
+}) {
+  const copy = await getHomeCopy(lang)
 
   return (
-    <>
-      <main className="flex flex-col space-y-8 bg-white">
-        <I18nProvider lang={lang} dictionary={dictionary}>
-          <HeroSection />
-          <AboutSection />
-          <AdvantageSection />
-          <HowToUseSection />
-          <FeaturesSection />
-          <FooterSection />
-        </I18nProvider>
-      </main>
-    </>
+    <HomeShell lang={lang}>
+      {V1_RELEASED_ON && (
+        <JsonLd data={videoSchema(lang, copy.release, V1_RELEASED_ON)} />
+      )}
+      <Home lang={lang} copy={copy} />
+    </HomeShell>
   )
 }
