@@ -1,0 +1,580 @@
+.day {
+  --gutter: 1rem;
+  position: relative;
+  background: var(--sky);
+  color: #fff;
+}
+
+.sky,
+.orbit,
+.track,
+.marker,
+.beginning {
+  display: none;
+}
+
+.bar {
+  padding: 3rem var(--gutter) 0;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.hours {
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  max-width: 36rem;
+  margin-top: 1rem;
+}
+
+.hour {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.moment {
+  position: relative;
+  display: grid;
+  gap: 2rem;
+  overflow: hidden;
+  padding: 4rem var(--gutter);
+  background: var(--sky);
+}
+
+.moment:last-child {
+  padding-bottom: 9rem;
+}
+
+.anchor {
+  position: absolute;
+  top: 0;
+}
+
+.window {
+  position: relative;
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.path {
+  position: absolute;
+  inset: 0;
+}
+
+.disc {
+  position: absolute;
+  top: calc(50% - 3.75rem);
+  left: calc(50% - 3.75rem);
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 9999px;
+  background: #fc9842;
+}
+
+.moon {
+  background: #f4f7fa;
+}
+
+.still {
+  display: none;
+}
+
+.picture {
+  align-self: flex-start;
+  width: auto;
+  max-width: min(100%, 22.5rem);
+  height: auto;
+}
+
+.link span {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.screen {
+  position: relative;
+  width: 88%;
+  height: auto;
+  margin: -1rem -0.5rem 0 auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 32px rgb(5 10 25 / 0.5);
+}
+
+@media (min-width: 640px) {
+  .day {
+    --gutter: max(2rem, calc((100% - 72rem) / 2 + 2rem));
+  }
+}
+
+@media (min-width: 1024px) {
+  .moment {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 3rem;
+    align-items: center;
+    padding-block: 6rem;
+  }
+
+  .moment:last-child {
+    padding-bottom: 15rem;
+  }
+
+  .title {
+    font-size: 3.75rem;
+  }
+
+  .window {
+    max-width: none;
+  }
+
+  .still {
+    display: block;
+  }
+
+  .screen {
+    width: 60%;
+    margin: -3.25rem -1.5rem 0 auto;
+  }
+}
+
+@media (scripting: enabled) and ((min-height: 640px) or ((min-width: 1024px) and (min-height: 560px))) {
+  .day {
+    --free: calc(100svh - 17.25rem);
+    --window: min(var(--free), 38rem);
+    --top: calc(3rem + (var(--free) - var(--window)) / 2);
+    --read: calc(var(--top) + var(--window) + 1rem);
+    --end: calc(var(--read) + 9.25rem);
+    --log: calc(var(--window) - 3rem);
+    --hill: 5rem;
+  }
+
+  .sky {
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+
+  .view {
+    position: sticky;
+    top: 0;
+    height: calc(100lvh + var(--hill));
+    overflow: hidden;
+  }
+
+  .tone,
+  .stars {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+  }
+
+  .stars {
+    bottom: var(--hill);
+    height: 100lvh;
+  }
+
+  .tone[data-on='true'],
+  .stars[data-on='true'] {
+    opacity: 1;
+  }
+
+  .frame {
+    position: absolute;
+    inset: 0 0 var(--hill);
+    z-index: 20;
+    pointer-events: none;
+  }
+
+  .bar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100svh;
+    padding-block: 0;
+  }
+
+  .bar a {
+    pointer-events: auto;
+  }
+
+  .title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .hours {
+    position: relative;
+    max-width: none;
+    margin: 0;
+  }
+
+  .hour {
+    position: relative;
+    justify-content: center;
+  }
+
+  .hours::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.35;
+    content: '';
+  }
+
+  .marker {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 0;
+    pointer-events: none;
+  }
+
+  .marker::before,
+  .hour::before {
+    position: absolute;
+    top: -0.5rem;
+    left: -0.5rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 9999px;
+    background: #fc9842;
+    transition:
+      background-color 0.5s ease,
+      opacity 0.3s ease;
+    content: '';
+  }
+
+  .hour::before {
+    left: calc(50% - 0.5rem);
+    opacity: 0;
+  }
+
+  .day[data-night='true'] .marker::before,
+  .day[data-night='true'] .hour::before {
+    background: #fff;
+  }
+
+  .moments {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows:
+      calc(var(--read) - var(--top)) repeat(var(--count), 56svh)
+      calc(var(--end) - 66svh);
+    padding: var(--top) var(--gutter) calc(100svh - var(--end) + var(--hill));
+  }
+
+  .track {
+    display: block;
+    grid-row: 2 / -2;
+    grid-column: 1;
+    visibility: hidden;
+  }
+
+  .moment {
+    display: contents;
+  }
+
+  .anchor {
+    position: static;
+    grid-row: calc(var(--at) + 1);
+    grid-column: 1;
+    align-self: start;
+    height: 0;
+    scroll-margin-top: 22svh;
+  }
+
+  .text {
+    position: sticky;
+    top: var(--read);
+    grid-row: calc(var(--at) + 1) / -1;
+    grid-column: 1;
+    align-self: start;
+    width: 100%;
+    max-width: 40rem;
+    height: calc(var(--end) - var(--read));
+    margin-inline: auto;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+  }
+
+  .moment:is([data-state='ready'], [data-state='now']) .text {
+    opacity: 1;
+    transition: opacity 0.3s ease 0.15s;
+  }
+
+  .window,
+  .orbit {
+    position: sticky;
+    top: var(--top);
+    grid-row: 1 / -1;
+    grid-column: 1;
+    align-self: start;
+    height: var(--window);
+    margin-bottom: calc(var(--end) - var(--top) - var(--window));
+  }
+
+  .window {
+    container: window / size;
+    z-index: calc(1 + var(--at));
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.45s ease,
+      visibility 0s 0.45s;
+  }
+
+  .moment:is([data-state='ready'], [data-state='now']) .window {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      opacity 0.45s ease,
+      visibility 0s;
+  }
+
+  .moment[data-state='past'] .window {
+    opacity: 1;
+    transition: visibility 0s 0.5s;
+  }
+
+  .still {
+    display: none;
+  }
+
+  .fill {
+    height: 100%;
+  }
+
+  .post,
+  .screen {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.35s ease,
+      transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .moment:is([data-state='now'], [data-state='past'], [data-settled]) .post {
+    opacity: 1;
+    transform: none;
+    transition-delay: calc(120ms + var(--step) * 180ms);
+  }
+
+  .moment:is([data-state='now'], [data-state='past']) .screen {
+    opacity: 1;
+    transform: none;
+    transition-delay: 0.8s;
+  }
+
+  .log {
+    justify-content: flex-end;
+    height: var(--log);
+    container: log / size;
+  }
+
+  .moment[data-scene='screen'] .log {
+    justify-content: flex-start;
+  }
+
+  .post {
+    flex: none;
+  }
+
+  .post:has(img:not([alt=''])),
+  .post :has(img:not([alt=''])),
+  .log img:not([alt='']) {
+    min-height: 0;
+  }
+
+  .post:has(img:not([alt=''])) {
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 auto;
+  }
+
+  .post:has(img:not([alt=''])) > div > div {
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .stream {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stream > div {
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+
+  .stream img:not([alt='']) {
+    width: auto;
+    max-width: 100%;
+    height: calc(100% - 1rem);
+    object-fit: contain;
+  }
+
+  .screen {
+    --drop: -0.75rem;
+    --wide: 88%;
+    --rest: 26rem;
+    position: absolute;
+    right: 0.75rem;
+    bottom: calc(var(--drop) * -1);
+    width: min(
+      var(--wide),
+      calc((var(--window) + var(--drop) - var(--rest)) * 1.935)
+    );
+    margin: 0;
+  }
+
+  .moment[data-scene='screen'] .opener {
+    display: none;
+  }
+
+  @media (min-width: 1024px) {
+    .day {
+      --window: min(100svh - 9.5rem, 38.75rem);
+      --top: calc((100svh - var(--window)) / 2);
+      --read: 38svh;
+      --end: calc(var(--top) + var(--window));
+      --log: calc(var(--window) - 6.75rem);
+      --hill: 9rem;
+    }
+
+    .title {
+      font-size: 1.25rem;
+    }
+
+    .hours {
+      margin-bottom: 0.5rem;
+    }
+
+    .moments {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      column-gap: 3rem;
+    }
+
+    .window,
+    .orbit {
+      display: block;
+      grid-column: 2;
+    }
+
+    .screen {
+      --drop: clamp(0px, calc(var(--top) - 4.5rem), 3.5rem);
+      --wide: min(60%, 26rem);
+      --rest: 27rem;
+      right: calc(-1 * clamp(-0.75rem, 50vw - 35.5rem, 1.5rem));
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .orbit,
+    .marker {
+      display: none;
+    }
+
+    .hour[aria-current]::before {
+      opacity: 1;
+    }
+
+    .post,
+    .screen {
+      transform: none;
+    }
+
+    .moment[data-state='past'] .still {
+      opacity: 0;
+      transition: opacity 0.45s ease;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) and (min-width: 1024px) {
+    .still {
+      display: block;
+    }
+  }
+}
+
+@container window (max-height: 31rem) or (max-width: 19.5rem) or ((max-width: 40rem) and (max-height: 34rem)) {
+  .screen {
+    --rest: 18.5rem;
+  }
+
+  .moment[data-scene='screen'] :is(.thumb, .facts, .footer) {
+    display: none;
+  }
+}
+
+@container window (max-width: 19.5rem) {
+  .screen {
+    --rest: 23.25rem;
+  }
+}
+
+@container log (min-height: 29.5rem) {
+  .beginning {
+    display: block;
+  }
+}
+
+@container log (max-height: 32rem) {
+  .moment[data-id='welcome'] .beginning {
+    display: none;
+  }
+}
+
+@container log (max-width: 19.5rem) {
+  .moment[data-id='birthday'] .beginning {
+    display: none;
+  }
+}
+
+@container log (max-height: 31rem) {
+  .moment:not([data-scene='stopped']) .opener {
+    display: none;
+  }
+}
+
+@container log (max-width: 25rem) {
+  .stream > div > p {
+    min-height: 2rem;
+  }
+}
+
+@container log (max-height: 25rem) {
+  .stream img:not([alt='']) {
+    display: none;
+  }
+}
+
+@container log (max-height: 20.5rem) {
+  .stream img[width='80'] {
+    display: none;
+  }
+}
+
+@container log (max-height: 20.5rem) or ((max-width: 19.5rem) and (max-height: 22.5rem)) {
+  .reply {
+    display: none;
+  }
+}
+
+@container log (max-height: 18rem) {
+  .footer {
+    display: none;
+  }
+}

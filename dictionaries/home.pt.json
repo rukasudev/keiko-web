@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "features": "O que tem de novo",
+    "catalog": "O que eu faço",
+    "news": "Novidades da v1",
+    "start": "Como começar",
+    "faq": "Perguntas",
+    "support": "Suporte",
+    "add": "Adicionar o Keiko"
+  },
+  "release": {
+    "line": "A v1 do Keiko chegou",
+    "action": "Ver as novidades",
+    "videoAlt": "Vídeo com música: o Keiko mostra as 7 funcionalidades novas da v1 e como configurar ficou fácil.",
+    "play": "Assistir com som",
+    "videoFailed": "O vídeo não carregou. Tente de novo."
+  },
+  "catalog": {
+    "new": "Novo na v1",
+    "categories": [
+      {
+        "id": "moderation",
+        "name": "Moderação",
+        "features": [
+          {
+            "id": "welcome",
+            "name": "Mensagens de Boas-Vindas",
+            "line": "Recebo cada membro novo no canal que você escolher, com um banner feito com a foto dele.",
+            "new": false
+          },
+          {
+            "id": "auto_roles",
+            "name": "Cargos Automáticos",
+            "line": "Dou um cargo para quem entra e outros conforme o tempo de servidor.",
+            "new": false
+          },
+          {
+            "id": "reaction_roles",
+            "name": "Cargos por Reação",
+            "line": "Deixo um menu fixo no canal para cada um escolher os próprios cargos.",
+            "new": true
+          },
+          {
+            "id": "block_links",
+            "name": "Bloqueio de Links",
+            "line": "Barro links nas mensagens, com exceções por site, cargo e canal.",
+            "new": false
+          },
+          {
+            "id": "block_words",
+            "name": "Bloqueio de Palavras",
+            "line": "Você faz a lista e a palavra é barrada antes de alguém ver.",
+            "new": true
+          },
+          {
+            "id": "clear_messages",
+            "name": "Limpar mensagens",
+            "line": "Apago várias mensagens de uma vez quando o canal sai do controle.",
+            "new": true
+          }
+        ]
+      },
+      {
+        "id": "notifications",
+        "name": "Notificações",
+        "features": [
+          {
+            "id": "birthdays",
+            "name": "Lembretes de Aniversário",
+            "line": "Dou os parabéns no dia, no horário e no fuso que você escolher.",
+            "new": false
+          },
+          {
+            "id": "twitch",
+            "name": "Lives da Twitch",
+            "line": "Aviso quando a live começa e atualizo o aviso quando ela acaba.",
+            "new": false
+          },
+          {
+            "id": "kick",
+            "name": "Lives da Kick",
+            "line": "Aviso quando a live começa na Kick e atualizo o aviso quando ela acaba.",
+            "new": true
+          },
+          {
+            "id": "youtube_live",
+            "name": "Lives do YouTube",
+            "line": "Aviso quando a live começa de verdade, e não quando ela é agendada.",
+            "new": true
+          },
+          {
+            "id": "youtube_videos",
+            "name": "Vídeos do YouTube",
+            "line": "Posto cada vídeo novo dos canais que você segue.",
+            "new": false
+          }
+        ]
+      },
+      {
+        "id": "community",
+        "name": "Comunidade",
+        "features": [
+          {
+            "id": "levels",
+            "name": "XP e Níveis",
+            "line": "Conto XP no chat e em call, comemoro cada nível e posso dar cargos.",
+            "new": true
+          },
+          {
+            "id": "screen_share",
+            "name": "Compartilhar tela em grupo",
+            "line": "Abro uma sala no navegador e a turma assiste à sua tela junto, no computador ou no celular.",
+            "new": true
+          }
+        ]
+      },
+      {
+        "id": "integrations",
+        "name": "Integrações",
+        "features": [
+          {
+            "id": "stream_elements",
+            "name": "Comandos do StreamElements",
+            "line": "Respondo no Discord aos comandos de chat do seu streamer.",
+            "new": false
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "id": "translate",
+        "name": "Traduzir mensagem",
+        "line": "Traduzo uma mensagem para quem fala outra língua no servidor.",
+        "new": false
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Adicione o Keiko",
+      "line": "Escolha o seu servidor e confirme no Discord."
+    },
+    {
+      "title": "Escolha o que você quer",
+      "line": "Digite /configurar e clique para configurar algo."
+    },
+    {
+      "title": "Revise e ative",
+      "line": "Eu mostro como vai ficar antes de publicar qualquer coisa."
+    }
+  ],
+  "faq": [
+    {
+      "question": "O Keiko é grátis?",
+      "answer": "Sim. Tudo o que você vê nesta página é gratuito."
+    },
+    {
+      "question": "Preciso criar conta?",
+      "answer": "Não, você faz tudo pelo Discord e não precisa criar conta em mais nenhum lugar."
+    },
+    {
+      "question": "Preciso sair do Discord para configurar?",
+      "answer": "Não. Você digita `/configurar` no seu servidor e escolhe tudo em botões e menus. Não existe site para abrir."
+    },
+    {
+      "question": "Quem pode configurar o Keiko?",
+      "answer": "Quem administra o servidor e os cargos que você escolher como Tutores do Keiko."
+    },
+    {
+      "question": "E se eu quiser mudar minhas configurações?",
+      "answer": "Abra o painel da funcionalidade em `/configurar` e edite, pause ou desative tudo pelos botões e menus do Discord!"
+    },
+    {
+      "question": "Preciso ativar tudo?",
+      "answer": "Não. Você ativa uma por uma e escolhe só as que combinam com o seu servidor."
+    },
+    {
+      "question": "Dá para ver como fica antes de todo mundo?",
+      "answer": "Dá. Antes de ativar, toque em Pré-visualizar e só você vê a mensagem pronta."
+    },
+    {
+      "question": "Quantos streamers e youtubers dá para acompanhar?",
+      "answer": "Nas lives, até 3 na Twitch, 3 na Kick e 3 no YouTube. Para avisar de vídeo novo, até 2 youtubers."
+    },
+    {
+      "question": "O Keiko guarda as conversas do servidor?",
+      "answer": "Não. Ele olha as mensagens só para o que você ativou, como bloquear links, e descarta o texto. O que fica guardado é o link bloqueado, por até 90 dias."
+    },
+    {
+      "question": "E se eu remover o Keiko sem querer?",
+      "answer": "As configurações ficam guardadas por 400 dias. Adicione o Keiko de novo e despause cada funcionalidade em `/configurar`. Só o XP dos membros recomeça do zero."
+    },
+    {
+      "question": "Quais línguas o Keiko fala?",
+      "answer": "Português e inglês. Você escolhe a língua do servidor nas configurações."
+    },
+    {
+      "question": "E se eu travar em algum passo?",
+      "answer": "Digite `/suporte` ou entre no servidor de suporte. Quem responde é gente."
+    }
+  ],
+  "closing": {
+    "title": "Posso me juntar?",
+    "line": "Clique abaixo e em 3 passos seu servidor fica bem mais legal com o Keiko 🐶"
+  },
+  "footer": {
+    "site": "Site",
+    "help": "Ajuda",
+    "code": "Código no GitHub",
+    "madeBy": "Feito por @rukasudev",
+    "legal": "Regras",
+    "terms": "Termos de uso",
+    "privacy": "Política de privacidade"
+  },
+  "keiko": {
+    "sitting": "O Keiko, um corgi laranja de óculos e coleira azul",
+    "waving": "O Keiko acenando com a pata",
+    "cake": "O Keiko segurando um prato com bolo"
+  }
+}

@@ -1,9 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { match } from '@formatjs/intl-localematcher'
 import Negotiator from 'negotiator'
+import { SUPPORT_URL, inviteUrl } from '@/lib/site'
 
 const defaultLocale = 'en'
 const locales = ['pt', 'en']
+const SAVED = 'userLang'
+const YEAR = 60 * 60 * 24 * 365
 
 function getLocale(request: NextRequest): string {
   try {
@@ -22,6 +25,11 @@ function getLocale(request: NextRequest): string {
   }
 }
 
+function varied(response: NextResponse) {
+  response.headers.append('Vary', 'Accept-Language, Cookie')
+  return response
+}
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
@@ -29,27 +37,30 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
-  if (pathname.includes('api')) {
+  if (pathname.startsWith('/api')) {
     return NextResponse.next()
   }
 
   if (pathname.includes('/invite')) {
-    return NextResponse.redirect(
-      new URL('/v1/invite', 'https://api.keikobot.com'),
-    )
+    const source = request.nextUrl.searchParams.get('source')
+    return NextResponse.redirect(inviteUrl(source || 'short-link'))
   }
 
   if (pathname.includes('/support')) {
-    return NextResponse.redirect(
-      new URL('/v1/support', 'https://api.keikobot.com'),
-    )
+    return NextResponse.redirect(SUPPORT_URL)
   }
 
-  // /en → redirect 301 to / (eliminated as a standalone route)
+  // /en → redirect 301 to / (eliminated as a standalone route); English becomes the saved choice
   if (pathname === '/en' || pathname.startsWith('/en/')) {
     const url = request.nextUrl.clone()
     url.pathname = pathname.replace(/^\/en/, '') || '/'
-    return NextResponse.redirect(url, 301)
+    const response = NextResponse.redirect(url, 301)
+    response.cookies.set(SAVED, 'en', {
+      path: '/',
+      maxAge: YEAR,
+      sameSite: 'lax',
+    })
+    return response
   }
 
   // /pt → serve PT content
@@ -57,24 +68,16 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
-  // / → detect language and route accordingly
-  if (pathname === '/') {
-    const locale = getLocale(request)
-    if (locale !== defaultLocale) {
-      const url = request.nextUrl.clone()
-      url.pathname = `/${locale}`
-      return NextResponse.redirect(url, 308)
-    }
-    const url = request.nextUrl.clone()
-    url.pathname = `/${defaultLocale}`
-    return NextResponse.rewrite(url)
-  }
-
-  // Any other path without locale → redirect to detected locale
-  const locale = getLocale(request)
+  // Any path without locale → the saved choice or the browser's, EN served in place
+  const saved = request.cookies.get(SAVED)?.value
+  const locale = saved && locales.includes(saved) ? saved : getLocale(request)
+  const page = pathname === '/' ? '' : pathname
   const url = request.nextUrl.clone()
-  url.pathname = `/${locale}${pathname}`
-  return NextResponse.redirect(url, 308)
+  url.pathname = `/${locale}${page}`
+  if (locale !== defaultLocale) {
+    return varied(NextResponse.redirect(url, 307))
+  }
+  return varied(NextResponse.rewrite(url))
 }
 
 export const config = {

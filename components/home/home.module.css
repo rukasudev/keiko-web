@@ -1,0 +1,173 @@
+.front {
+  transform: translateX(-6%);
+}
+
+.back {
+  transform: translateX(-2%);
+}
+
+.wag {
+  animation: wag 3.6s ease-in-out 1.2s 3;
+  transform-origin: 50% 90%;
+}
+
+.letter {
+  animation: letter 1ms linear both;
+}
+
+.line {
+  animation: appear 0.3s ease both;
+}
+
+.answer {
+  animation: appear 0.25s ease both;
+}
+
+.guest {
+  animation: guest 0.45s cubic-bezier(0.3, 1.5, 0.6, 1) both;
+}
+
+.meter {
+  transform-origin: left;
+  animation: meter linear both;
+}
+
+.pointer {
+  transition: transform 0.8s cubic-bezier(0.3, 0.1, 0.2, 1);
+}
+
+.tap {
+  animation: tap 0.4s ease both;
+}
+
+.ripple {
+  animation: ripple 0.5s ease-out both;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .front {
+      animation: front linear both;
+      animation-timeline: view();
+    }
+
+    .back {
+      animation: back linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes front {
+  from {
+    transform: translateX(-12%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes back {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-12%);
+  }
+}
+
+@keyframes wag {
+  0%,
+  60%,
+  100% {
+    transform: skewX(0deg);
+  }
+  15% {
+    transform: skewX(-2deg);
+  }
+  30% {
+    transform: skewX(2deg);
+  }
+  45% {
+    transform: skewX(-1deg);
+  }
+}
+
+@keyframes letter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes guest {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes meter {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes tap {
+  50% {
+    transform: scale(0.8);
+  }
+}
+
+@keyframes ripple {
+  from {
+    opacity: 0.8;
+    transform: scale(0.3);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wag,
+  .letter,
+  .meter {
+    animation: none;
+  }
+
+  .pointer {
+    transition: opacity 0.2s ease;
+  }
+
+  .tap {
+    animation: none;
+  }
+
+  .ripple {
+    animation: appear 0.2s ease both;
+  }
+
+  .guest {
+    animation-name: appear;
+  }
+}

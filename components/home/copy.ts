@@ -1,0 +1,426 @@
+import type { Locale } from '@/dictionaries'
+
+type Line = { text: string; guest?: string; live?: boolean; party?: boolean }
+
+const pt = {
+  opening: {
+    title: 'Sou o cãozinho que cuida do seu servidor',
+    lead: 'O seu melhor amigo no Discord!',
+    line: 'Recebo bem quem chega, aviso quando lives começam, dou cargos e ajudo a manter seu servidor organizado e confortável ✨',
+    lines: [
+      { text: 'Oi, eu sou o Keiko!' },
+      { text: 'Um novo membro chegou!', guest: 'bia' },
+      {
+        text: 'Seu streamer favorito está ao vivo!',
+        guest: 'duda-thumb',
+        live: true,
+      },
+      { text: 'Feliz aniversário, amigo!', guest: 'caio', party: true },
+    ] as Line[],
+    bark: 'WOOF WOOF!',
+    pet: 'Fazer carinho no Keiko',
+  },
+  about: {
+    title: 'Aprendo rápido',
+    line: 'Você me ensina uma vez e eu faço todo dia. Escolha o que eu faço no seu servidor, confira como vai ficar e ative. Daí em diante é comigo.',
+    proofs: [
+      { value: 15, label: 'Funcionalidades de administração e moderação' },
+      { value: 3, label: 'Plataformas de live: Twitch, YouTube e Kick' },
+      { value: 2, label: 'Línguas: português e inglês' },
+    ],
+  },
+  stages: {
+    title: 'Quer experimentar?',
+    line: 'Me veja trabalhando abaixo, estas são as mensagens que eu mando no Discord de verdade! Você pode brincar com elas 🐶',
+    used: 'usou',
+    typing: 'Keiko está digitando',
+    ephemeral: 'Só você pode ver esta mensagem',
+    dismiss: 'Ignorar mensagem',
+    footer: '-# • Use o comando `/reportar` para me contar um bug',
+    server: 'Clube do Pixel',
+    live: {
+      title: 'Aviso quando a live começa',
+      line: 'Um aviso por live na Twitch, no YouTube ou na Kick. Até 3 streamers em cada uma, como você preferir.',
+      channel: 'lives',
+      times: ['17:55', '18:00'],
+      chat: 'tem live da duda hoje?',
+      content:
+        '<@everyone> Duda Music está ao vivo! https://www.youtube.com/watch?v=pT6wN1xYc3J',
+      author: 'Duda Music',
+      name: 'Live de sábado: tocando os pedidos do chat 🎸',
+      cover: 'A capa da live de sábado da Duda Music.',
+      online: '🟢 Ao vivo',
+      offline: '🔴 Live encerrada | ⌛️ Duração: 2h 12m',
+      watch: 'Assistir no YouTube',
+      hints: {
+        waiting: 'A Duda vai entrar ao vivo.',
+        live: 'A live da Duda começou e a turma já sabe.',
+      },
+      end: 'Encerrar a live',
+      again: 'Começar outra live',
+    },
+    welcome: {
+      title: 'Recebo cada pessoa nova no seu servidor',
+      line: 'Faço um banner super estiloso e personalizado, com a imagem que você escolher e a foto da pessoa que entrou.',
+      channel: 'boas-vindas',
+      time: '18:32',
+      heading: 'Um novo membro chegou! 🎉',
+      messages: [
+        'Boas-vindas ao Clube do Pixel, <@Bia>!',
+        'Olha quem chegou! <@Caio>',
+        '<@Rafa> acabou de chegar!',
+      ],
+      footer: 'Divirta-se!',
+      reply: 'chega mais, a casa é sua!',
+      banner: 'O banner de boas-vindas com a foto de $name.',
+      hint: 'Escolha várias mensagens, eu sorteio uma a cada nova pessoa.',
+      next: 'Receber outra pessoa',
+    },
+    roles: {
+      title: 'Menu de seleção de cargos',
+      line: 'Se quiser, também posso enviar um menu fixo em um canal para as novas pessoas escolherem os próprios cargos.',
+      channel: 'cargos',
+      time: '15:41',
+      heading: '🎮 Escolha seus jogos',
+      text: 'Pegue o cargo e fique sabendo de cada partida!',
+      how: 'Reaja com o emoji de um cargo para pegar ele, e tire a reação para largar.',
+      roles: [
+        { name: 'Valorant', emoji: '🎯', color: '#fa4454' },
+        { name: 'LoL', emoji: '⚔️', color: '#c8aa6e' },
+        { name: 'Minecraft', emoji: '⛏️', color: '#62b33a' },
+        { name: 'Roblox', emoji: '🧱', color: '#4f97f9' },
+      ],
+      profile: {
+        handle: 'bia.costa',
+        since: 'Membro desde',
+        date: '12 de mar. de 2025',
+        roles: 'Cargos',
+        base: 'Membros',
+      },
+      hint: 'Escolha uma reação e veja o cargo chegar no perfil da Bia.',
+    },
+    panel: {
+      title: 'Tudo pelo Discord',
+      line: 'Cada funcionalidade tem o próprio painel dentro do Discord. Configure, edite, pause ou desative quando quiser.',
+      channel: 'equipe',
+      time: '14:05',
+      command: '/configurar',
+      heading: '🚫 Bloqueio de Links',
+      paused: 'Pausado',
+      text: 'Estou de olho nos links enviados no servidor e sigo as regras abaixo.',
+      settings:
+        '### Configurações Gerais\n🚦 **Modo de bloqueio:** Bloquear todos\n💬 **Minha resposta ao bloquear**\n> Nada de links por aqui! :p',
+      exceptions: '### Exceções\n#️⃣ **Canais permitidos:** <#divulgação>',
+      edit: 'Editar',
+      pause: 'Pausar',
+      unpause: 'Despausar',
+      disable: 'Desativar',
+      history: 'Histórico',
+      hints: {
+        on: 'Escolha Pausar e veja o painel mudar.',
+        off: 'Pausei. As regras continuam guardadas.',
+        edit: 'Editar abre essa parte com o que você já escolheu.',
+        disable: 'Desativar apaga as regras, e eu pergunto antes.',
+        history: 'Histórico mostra cada mudança e quem fez.',
+      },
+    },
+  },
+  start: {
+    title: 'Veja como é rápido começar',
+    line: 'Três passos e eu já começo a trabalhar. Tudo em botões e menus, sem sair do Discord.',
+    demo: 'Demonstração: o Keiko chega no servidor, alguém digita /configurar, escolhe as boas-vindas, revisa e ativa.',
+    pause: 'Pausar',
+    resume: 'Continuar',
+    play: 'Ver acontecer',
+    again: 'Ver de novo',
+    channel: 'equipe',
+    placeholder: 'Conversar em #equipe',
+    send: 'Enviar',
+    command: '/configurar',
+    times: ['18:19', '18:20', '18:21', '18:22'],
+    beginning: {
+      title: 'Bem-vindo(a) a #equipe!',
+      line: 'Este é o começo do canal #equipe.',
+    },
+    need: 'quem vai receber o pessoal que chega?',
+    chat: 'coloquei o keiko aqui no servidor!',
+    greeting:
+      '## 🐶 Opa, cheguei!\nEu sou o **Keiko**, o novo cãozinho do servidor, e vim deixar este cantinho ainda mais aconchegante! ✨',
+    greetingEnd: '-# Quer me conhecer melhor? É só chamar com `/ajuda`!',
+    dashboard: {
+      heading:
+        '## 🐶 Configuração do Servidor\nEscolha o que você quer ajustar e eu te guio passo a passo!',
+      open: 'Abrir',
+      rows: [
+        '🛡️ **Moderação**\n-# Recebo novos membros, dou cargos a eles e cuido dos links do servidor',
+        '🔔 **Notificações**\n-# Aviso quando seus criadores entram ao vivo ou postam, e nos aniversários',
+        '🎉 **Comunidade**\n-# Aproximo os membros e celebro quem participa do chat e das calls',
+        '🔌 **Integrações**\n-# Conecto o servidor a outras plataformas, como o StreamElements',
+      ],
+    },
+    category: {
+      heading:
+        '## 🛡️ Moderação\nEscolha uma funcionalidade para configurar ou gerenciar!',
+      open: 'Configurar',
+      rows: [
+        '🎉 **Mensagens de Boas-Vindas**\n-# Recebo cada novo membro com uma mensagem',
+        '👩‍🎓 **Cargos Automáticos**\n-# Dou cargos para quem entra e por tempo no servidor',
+        '🏷️ **Cargos por Reação**\n-# Dou os cargos que os membros escolhem nos meus menus',
+        '🚫 **Bloqueio de Links**\n-# Bloqueio os links que você não quer no servidor',
+        '🔇 **Bloqueio de Palavras**\n-# Bloqueio as palavras que você não quer no servidor',
+      ],
+    },
+    card: {
+      heading:
+        '## 🎉 Configurando Mensagens de Boas-Vindas\nEu recebo cada novo membro com uma mensagem e um banner, no canal que você escolher!',
+      channel: '📺 **Canal**',
+      picked: '#boas-vindas',
+      message: '💬 **Mensagem de boas-vindas**',
+      preset: 'Padrão do Keiko',
+      design: '🎨 **Design do banner**\n> Fundo com a imagem do servidor',
+      step: '-# • Passo 2 de 3 | Use o comando `/reportar` para me contar um bug',
+      preview: 'Pré-visualizar',
+      next: 'Avançar',
+      back: 'Voltar',
+    },
+    review: {
+      heading:
+        '## ✅ Tudo certo?\nEsse é o resumo das suas escolhas até aqui. Tudo certo para eu ativar a funcionalidade **Mensagens de Boas-Vindas** com as configurações abaixo? 🐶',
+      lines:
+        '📺 **Canal:** <#boas-vindas>\n📝 **Título**\n> Um novo membro chegou! 🎉\n🎨 **Design do banner:** Fundo com a imagem do servidor',
+      step: '-# • Passo 3 de 3 | Use o comando `/reportar` para me contar um bug',
+      confirm: 'Confirmar',
+      back: 'Voltar',
+    },
+    enabled:
+      '### 🎉 Funcionalidade ativada com sucesso!\nAtivei a funcionalidade **Mensagens de Boas-Vindas**, a pedido de <@Caio>! 🚀\n\nPara fazer alterações ou desativar, use o `/configurar` 🔄',
+  },
+  catalog: {
+    title: 'Dê uma olhadinha em tudo que eu sei fazer 🐶',
+    line: 'Tudo de graça, você escolhe o que o seu servidor precisa!',
+    extras: 'Mais truques',
+    free: 'Gostou? Me adicione\u00a0💖',
+  },
+  release: {
+    title: 'A v1 chegou e eu aprendi 7 coisas novas! Vem ver!',
+    line: 'Veja o resumo do que tem de novo.',
+  },
+  questions: {
+    line: 'A sua não está aqui?',
+    link: 'Pergunte no servidor de suporte',
+  },
+}
+
+export type PageCopy = typeof pt
+
+const en: PageCopy = {
+  opening: {
+    title: "I'm the pup who looks after your server",
+    lead: 'Your best friend on Discord!',
+    line: 'I welcome whoever joins, tell everyone when streams start, give out roles and help keep your server tidy and cozy ✨',
+    lines: [
+      { text: "Hi, I'm Keiko!" },
+      { text: 'A new member has joined!', guest: 'bia' },
+      {
+        text: 'Your favorite streamer is live!',
+        guest: 'duda-thumb',
+        live: true,
+      },
+      { text: 'Happy birthday, friend!', guest: 'caio', party: true },
+    ],
+    bark: 'WOOF WOOF!',
+    pet: 'Pet Keiko',
+  },
+  about: {
+    title: "I'm a fast learner",
+    line: "Teach me once and I'll do it every day. Pick what I do in your server, check how it will look and turn it on. From there, leave it to me.",
+    proofs: [
+      { value: 15, label: 'Admin and moderation features' },
+      { value: 3, label: 'Streaming platforms: Twitch, YouTube and Kick' },
+      { value: 2, label: 'Languages: English and Portuguese' },
+    ],
+  },
+  stages: {
+    title: 'Want to try me out?',
+    line: 'See me at work below. These are the real messages I send on Discord! Go ahead and play with them 🐶',
+    used: 'used',
+    typing: 'Keiko is typing',
+    ephemeral: 'Only you can see this',
+    dismiss: 'Dismiss message',
+    footer: '-# • Use the `/report` command to tell me a bug',
+    server: 'Pixel Club',
+    live: {
+      title: 'I post when the stream starts',
+      line: 'One post per stream on Twitch, YouTube or Kick. Up to 3 streamers on each one, however you like.',
+      channel: 'streams',
+      times: ['17:55', '18:00'],
+      chat: 'is duda live today?',
+      content:
+        '<@everyone> Duda Music is live! https://www.youtube.com/watch?v=pT6wN1xYc3J',
+      author: 'Duda Music',
+      name: "Saturday live: playing the chat's requests 🎸",
+      cover: "The cover of Duda Music's Saturday stream.",
+      online: '🟢 Live now',
+      offline: '🔴 Stream ended | ⌛️ Duration: 2h 12m',
+      watch: 'Watch on YouTube',
+      hints: {
+        waiting: 'Duda is about to go live.',
+        live: "Duda's stream started and everyone already knows.",
+      },
+      end: 'End the stream',
+      again: 'Start another stream',
+    },
+    welcome: {
+      title: 'I greet every new person in your server',
+      line: 'I make a stylish banner of your own, with the image you pick and the picture of whoever joined.',
+      channel: 'welcome',
+      time: '18:32',
+      heading: 'A new member has joined! 🎉',
+      messages: [
+        'Welcome to Pixel Club, <@Bia>!',
+        'Look who just arrived! <@Caio>',
+        '<@Rafa> just arrived!',
+      ],
+      footer: 'Have fun!',
+      reply: 'come on in, make yourself at home!',
+      banner: "The welcome banner with $name's picture.",
+      hint: 'Write a few messages and I pick one at random for each new person.',
+      next: 'Greet someone else',
+    },
+    roles: {
+      title: 'A menu for picking roles',
+      line: 'If you want, I can also keep a menu in a channel so new people pick their own roles.',
+      channel: 'roles',
+      time: '15:41',
+      heading: '🎮 Pick your games',
+      text: 'Grab a role and hear about every match!',
+      how: "React with a role's emoji to take it, and remove your reaction to drop it.",
+      roles: [
+        { name: 'Valorant', emoji: '🎯', color: '#fa4454' },
+        { name: 'LoL', emoji: '⚔️', color: '#c8aa6e' },
+        { name: 'Minecraft', emoji: '⛏️', color: '#62b33a' },
+        { name: 'Roblox', emoji: '🧱', color: '#4f97f9' },
+      ],
+      profile: {
+        handle: 'bia.costa',
+        since: 'Member since',
+        date: 'Mar 12, 2025',
+        roles: 'Roles',
+        base: 'Members',
+      },
+      hint: "Pick a reaction and watch the role land on Bia's profile.",
+    },
+    panel: {
+      title: 'All inside Discord',
+      line: 'Each feature has its own panel on Discord. Set it up, edit it, pause it or turn it off whenever you like.',
+      channel: 'staff',
+      time: '14:05',
+      command: '/setup',
+      heading: '🚫 Link Blocking',
+      paused: 'Paused',
+      text: "I'm keeping an eye on links sent in the server, following the rules below.",
+      settings:
+        '### General Settings\n🚦 **Blocking mode:** Block all\n💬 **My response when blocking**\n> No links here! :p',
+      exceptions: '### Exceptions\n#️⃣ **Allowed channels:** <#promo>',
+      edit: 'Edit',
+      pause: 'Pause',
+      unpause: 'Unpause',
+      disable: 'Disable',
+      history: 'History',
+      hints: {
+        on: 'Pick Pause and watch the panel change.',
+        off: 'Paused. The rules are still saved.',
+        edit: 'Edit opens that part with what you already picked.',
+        disable: 'Disable deletes the rules, and I ask you first.',
+        history: 'History shows every change and who made it.',
+      },
+    },
+  },
+  start: {
+    title: 'See how quick it is to start',
+    line: 'Three steps and I am already working. All in buttons and menus, without leaving Discord.',
+    demo: 'Demo: Keiko joins the server, someone types /setup, picks the welcome messages, reviews and turns them on.',
+    pause: 'Pause',
+    resume: 'Resume',
+    play: 'Watch it happen',
+    again: 'Watch again',
+    channel: 'staff',
+    placeholder: 'Message #staff',
+    send: 'Send',
+    command: '/setup',
+    times: ['18:19', '18:20', '18:21', '18:22'],
+    beginning: {
+      title: 'Welcome to #staff!',
+      line: 'This is the start of the #staff channel.',
+    },
+    need: 'who is going to greet the newcomers?',
+    chat: 'just added keiko to the server!',
+    greeting:
+      "## 🐶 Hey, I'm here!\nI'm **Keiko**, the server's new pup, and I came to make this little corner even cozier! ✨",
+    greetingEnd: '-# Want to get to know me better? Just call me with `/help`!',
+    dashboard: {
+      heading:
+        "## 🐶 Server Setup\nPick what you want to set up and I'll guide you step by step!",
+      open: 'Open',
+      rows: [
+        '🛡️ **Moderation**\n-# I welcome new members, give them roles and keep an eye on links in the server',
+        '🔔 **Notifications**\n-# I let the server know when your creators go live or post, and on birthdays',
+        '🎉 **Community**\n-# I bring the members closer and celebrate everyone who takes part in the chat and the calls',
+        '🔌 **Integrations**\n-# I connect the server to other platforms, like StreamElements',
+      ],
+    },
+    category: {
+      heading: '## 🛡️ Moderation\nPick a feature to set up or manage!',
+      open: 'Set up',
+      rows: [
+        '🎉 **Welcome Messages**\n-# I greet every new member with a message',
+        '👩‍🎓 **Auto Roles**\n-# I give roles to new members, and more as time goes by',
+        '🏷️ **Reaction Roles**\n-# I give the roles your members pick on my menus',
+        "🚫 **Link Blocking**\n-# I block the links you don't want in your server",
+        "🔇 **Word Blocking**\n-# I block the words you don't want in your server",
+      ],
+    },
+    card: {
+      heading:
+        '## 🎉 Setting up Welcome Messages\nI welcome every new member with a message and a banner, in the channel you choose!',
+      channel: '📺 **Channel**',
+      picked: '#welcome',
+      message: '💬 **Welcome message**',
+      preset: "Keiko's default",
+      design: '🎨 **Banner design**\n> Server image background',
+      step: '-# • Step 2 of 3 | Use the `/report` command to tell me a bug',
+      preview: 'Preview',
+      next: 'Next',
+      back: 'Back',
+    },
+    review: {
+      heading:
+        "## ✅ All set?\nHere's a summary of your choices so far. All set for me to turn on the **Welcome Messages** feature with the settings below? 🐶",
+      lines:
+        '📺 **Channel:** <#welcome>\n📝 **Title**\n> A new member has joined! 🎉\n🎨 **Banner design:** Server image background',
+      step: '-# • Step 3 of 3 | Use the `/report` command to tell me a bug',
+      confirm: 'Confirm',
+      back: 'Back',
+    },
+    enabled:
+      '### 🎉 Feature enabled successfully!\nI turned on the **Welcome Messages** feature, as <@Caio> asked! 🚀\n\nTo make changes or disable it, just use `/setup` 🔄',
+  },
+  catalog: {
+    title: 'Take a peek at everything I can do 🐶',
+    line: 'All of it is free, and you pick what your server needs!',
+    extras: 'More tricks',
+    free: 'Like it? Add me\u00a0💖',
+  },
+  release: {
+    title: 'v1 is here and I learned 7 new things! Come see!',
+    line: 'Watch the recap of what is new.',
+  },
+  questions: {
+    line: "Can't find yours here?",
+    link: 'Ask in the support server',
+  },
+}
+
+const COPY: Record<Locale, PageCopy> = { pt, en }
+
+export const pageCopy = (lang: Locale) => COPY[lang]

@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "features": "What's new",
+    "catalog": "What I do",
+    "news": "What is new in v1",
+    "start": "How to start",
+    "faq": "Questions",
+    "support": "Support",
+    "add": "Add Keiko"
+  },
+  "release": {
+    "line": "Keiko v1 is here",
+    "action": "See what is new",
+    "videoAlt": "Video with music: Keiko shows the 7 new features of v1 and how easy setting up got.",
+    "play": "Watch with sound",
+    "videoFailed": "The video did not load. Try again."
+  },
+  "catalog": {
+    "new": "New in v1",
+    "categories": [
+      {
+        "id": "moderation",
+        "name": "Moderation",
+        "features": [
+          {
+            "id": "welcome",
+            "name": "Welcome Messages",
+            "line": "I greet each new member in the channel you pick, with a banner made from their picture.",
+            "new": false
+          },
+          {
+            "id": "auto_roles",
+            "name": "Auto Roles",
+            "line": "I give a role to whoever joins and more roles as their time in the server grows.",
+            "new": false
+          },
+          {
+            "id": "reaction_roles",
+            "name": "Reaction Roles",
+            "line": "I keep a menu in the channel so everyone picks their own roles.",
+            "new": true
+          },
+          {
+            "id": "block_links",
+            "name": "Link Blocking",
+            "line": "I stop links in messages, with exceptions by website, role and channel.",
+            "new": false
+          },
+          {
+            "id": "block_words",
+            "name": "Word Blocking",
+            "line": "You make the list and the word is stopped before anyone sees it.",
+            "new": true
+          },
+          {
+            "id": "clear_messages",
+            "name": "Clear messages",
+            "line": "I delete many messages at once when a channel gets out of hand.",
+            "new": true
+          }
+        ]
+      },
+      {
+        "id": "notifications",
+        "name": "Notifications",
+        "features": [
+          {
+            "id": "birthdays",
+            "name": "Birthday Reminders",
+            "line": "I say happy birthday on the day, at the hour and in the time zone you pick.",
+            "new": false
+          },
+          {
+            "id": "twitch",
+            "name": "Twitch Streams",
+            "line": "I tell everyone when the stream starts and update the post when it ends.",
+            "new": false
+          },
+          {
+            "id": "kick",
+            "name": "Kick Streams",
+            "line": "I tell everyone when a Kick stream starts and update the post when it ends.",
+            "new": true
+          },
+          {
+            "id": "youtube_live",
+            "name": "YouTube Streams",
+            "line": "I tell everyone when the stream really starts, not when it is scheduled.",
+            "new": true
+          },
+          {
+            "id": "youtube_videos",
+            "name": "YouTube Videos",
+            "line": "I post every new video from the channels you follow.",
+            "new": false
+          }
+        ]
+      },
+      {
+        "id": "community",
+        "name": "Community",
+        "features": [
+          {
+            "id": "levels",
+            "name": "XP and Levels",
+            "line": "I count XP in chat and in calls, celebrate each level and can give roles.",
+            "new": true
+          },
+          {
+            "id": "screen_share",
+            "name": "Group screen share",
+            "line": "I open a room in the browser and your friends watch your screen together, on a computer or a phone.",
+            "new": true
+          }
+        ]
+      },
+      {
+        "id": "integrations",
+        "name": "Integrations",
+        "features": [
+          {
+            "id": "stream_elements",
+            "name": "StreamElements Commands",
+            "line": "I answer your streamer's chat commands on Discord.",
+            "new": false
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "id": "translate",
+        "name": "Translate message",
+        "line": "I translate a message for whoever speaks another language in your server.",
+        "new": false
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Add Keiko",
+      "line": "Pick your server and confirm on Discord."
+    },
+    {
+      "title": "Pick what you want",
+      "line": "Type /setup and click to set something up."
+    },
+    {
+      "title": "Review and turn it on",
+      "line": "I show how it will look before I post anything."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Keiko free?",
+      "answer": "Yes. Everything you see on this page is free."
+    },
+    {
+      "question": "Do I need to create an account?",
+      "answer": "No, you do everything on Discord and never need an account anywhere else."
+    },
+    {
+      "question": "Do I need to leave Discord to set Keiko up?",
+      "answer": "No. You type `/setup` in your server and pick everything with buttons and menus. There is no website to open."
+    },
+    {
+      "question": "Who can set Keiko up?",
+      "answer": "Whoever manages the server and the roles you pick as Keiko's Keepers."
+    },
+    {
+      "question": "What if I want to change my settings?",
+      "answer": "Open the feature's panel in `/setup` and edit it, pause it or turn it off, all with Discord's buttons and menus!"
+    },
+    {
+      "question": "Do I need to turn everything on?",
+      "answer": "No. You turn them on one by one and pick only the ones that suit your server."
+    },
+    {
+      "question": "Can I see how it looks before everyone else?",
+      "answer": "You can. Before turning it on, press Preview and only you see the finished message."
+    },
+    {
+      "question": "How many streamers and YouTubers can I follow?",
+      "answer": "For streams, up to 3 on Twitch, 3 on Kick and 3 on YouTube. For new videos, up to 2 YouTubers."
+    },
+    {
+      "question": "Does Keiko keep the server's conversations?",
+      "answer": "No. Keiko reads messages only for what you turned on, like blocking links, and discards the text. What stays is the blocked link, for up to 90 days."
+    },
+    {
+      "question": "What if I remove Keiko by accident?",
+      "answer": "The settings are kept for 400 days. Add Keiko again and unpause each feature in `/setup`. Only the members' XP starts over."
+    },
+    {
+      "question": "Which languages does Keiko speak?",
+      "answer": "Portuguese and English. You pick the server's language in the settings."
+    },
+    {
+      "question": "What if I get stuck?",
+      "answer": "Type `/support` or join the support server. A person answers you."
+    }
+  ],
+  "closing": {
+    "title": "Can I join you?",
+    "line": "Click below and in 3 steps your server gets a lot more fun with Keiko 🐶"
+  },
+  "footer": {
+    "site": "Site",
+    "help": "Help",
+    "code": "Code on GitHub",
+    "madeBy": "Made by @rukasudev",
+    "legal": "Rules",
+    "terms": "Terms of use",
+    "privacy": "Privacy policy"
+  },
+  "keiko": {
+    "sitting": "Keiko, an orange corgi with glasses and a blue collar",
+    "waving": "Keiko waving his paw",
+    "cake": "Keiko holding a plate with cake"
+  }
+}
