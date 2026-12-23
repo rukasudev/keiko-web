@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import { Inter } from 'next/font/google'
-import { Locale, getDictionary } from '@/dictionaries'
+import { Locale, getDictionary, isLocale } from '@/dictionaries'
+import { missingMetadata } from '@/lib/missing'
 import { pageMetadata } from '@/lib/site'
 import '../../styles/globals.css'
 
@@ -18,6 +19,8 @@ type Props = {
 export async function generateMetadata({
   params: { lang },
 }: Pick<Props, 'params'>): Promise<Metadata> {
+  if (!isLocale(lang)) return missingMetadata(lang)
+
   const { title, description, releaseV1 } = await getDictionary(lang)
 
   return {
