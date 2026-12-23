@@ -26,6 +26,9 @@ const config: Config = {
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
       },
+      fontFamily: {
+        inter: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+      },
       colors: {
         'keiko-bg-primary': '#589DFF',
         'keiko-bg-secondary': '#F4F7FA',
